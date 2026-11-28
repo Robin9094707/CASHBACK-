@@ -1,43 +1,43 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T16:51:21.381054+00:00",
-  "lastSuccessAt": "2026-11-28T16:51:21.381054+00:00",
+  "generatedAt": "2026-11-28T23:39:16.239614+00:00",
+  "lastSuccessAt": "2026-11-28T23:39:16.239614+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "SPARWELT",
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
-      "count": 35,
-      "updatedAt": "2026-11-28T16:51:21.381054+00:00"
+      "count": 34,
+      "updatedAt": "2026-11-28T23:39:16.239614+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
-      "count": 9,
-      "updatedAt": "2026-11-28T16:51:21.381054+00:00"
+      "count": 10,
+      "updatedAt": "2026-11-28T23:39:16.239614+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-11-28T16:51:21.381054+00:00"
+      "updatedAt": "2026-11-28T23:39:16.239614+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 1,
-      "updatedAt": "2026-11-28T16:51:21.381054+00:00"
+      "count": 2,
+      "updatedAt": "2026-11-28T23:39:16.239614+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-11-28T16:51:21.381054+00:00"
+      "updatedAt": "2026-11-28T23:39:16.239614+00:00"
     }
   ],
   "deals": [
@@ -491,32 +491,6 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
-      "id": "sparwelt-6776",
-      "title": "Ferrero-Produkte für mind. 6€ kaufen und 3€ Cashback sichern",
-      "kind": "Cashback",
-      "source": "SPARWELT",
-      "sourceUrl": "https://www.sparwelt.de/gratis/cashback",
-      "url": "https://www.ferrero-blackweeks.de/",
-      "conditionsUrl": "https://www.ferrero-blackweeks.de/tnb",
-      "image": "uploads/Gratis_generisch/Cashback_Rabatt_cd38c34a76.jpg",
-      "stores": [],
-      "facts": [
-        "Aktionszeitraum/Kaufzeitraum: 09.11. bis 28.11.2026",
-        "Aktionsprodukte: kinder Riegel, kinder Country, kinder bueno, duplo, duplo Chocnut, hanuta.",
-        "Limit: Die Aktion ist auf insgesamt 50.000 Teilnahmen limitiert."
-      ],
-      "purchasePeriod": "Aktionszeitraum/Kaufzeitraum: 09.11. bis 28.11.2026",
-      "purchaseEnd": "2026-11-28",
-      "deadline": "",
-      "reward": "Cashback",
-      "amountCents": 0,
-      "published": "2026-11-09T08:17:00.001Z",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
-    },
-    {
       "id": "sparwelt-6728",
       "title": "funny-frisch Linsen Chips 2 für 1",
       "kind": "Cashback",
@@ -960,6 +934,28 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
+      "id": "public-cc80e4e705fab89322",
+      "title": "Gratis 2 Dosen Anheuser Busch Bud in der Logo App",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/user-deals/gratis-2-dosen-anheuser-busch-bud-in-der-logo-app/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/gratis-2-dosen-anheuser-busch-bud-in-der-logo-app/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/11/3fe7458d7e2ac7d6785fcae577dbbe6036c59bffcf90d16da061452cfa861692-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-11-29T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-c04598a720f8584033",
       "title": "Rätsel-Adventskalender GRATIS bei FallKnacker: 24 Türchen für Kinder, Teens und Erwachsene",
       "kind": "Gratisartikel",
@@ -1167,72 +1163,111 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-8d5609b90d49fe5f6b",
-      "title": "WhatsApp-Gutschein-Drops: Jeden Tag ein BestChoice-Gutschein – bis Ende November",
-      "kind": "Coupons",
-      "reward": "Coupons",
-      "url": "https://www.dealdoktor.de/whatsapp-gutschein-drops/",
+      "id": "public-16290670803bc87632",
+      "title": "Fitness First Cyber Monday: 12 Wochen kostenlos trainieren bei 24-Monats-Mitgliedschaft",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/fitness-first-aktion/",
       "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/whatsapp-gutschein-drops/",
+      "sourceUrl": "https://www.dealdoktor.de/fitness-first-aktion/",
       "conditionsUrl": "",
       "image": "",
       "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-11-28T18:30:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-67e3886cb9e02a5a0a",
+      "title": "🚗 Verivox: Kfz Versicherung wechseln + 60€ BestChoice-/Amazon.de-Gutschein",
+      "kind": "Coupons",
+      "reward": "Coupons",
+      "url": "https://www.dealdoktor.de/verivox-kfz-bonus-deal/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/verivox-kfz-bonus-deal/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/08/Bildschirmfoto_2026-10-02_um_08.29.03-721x400.jpg",
+      "stores": [
+        "Rossmann",
+        "Amazon"
+      ],
       "facts": [
-        "Codewort eintragen: Im täglichen Drop-Beitrag findet ihr das Codewort des Tages und den Link zum Teilnahmeformular. Tragt dort eure E-Mail-Adresse und das Codewort bis 23:59 Uhr ein, fertig.",
-        "🍀 Auslosung: Am nächsten Morgen losen wir unter allen Teilnahmen mit dem richtigen Codewort aus."
+        "Während der Registrierung nicht auf anderen Seiten surfen (sonst kann es sein, dass euch euer Bonus nicht richtig zugeordnet werden kann)"
       ],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
       "amountCents": 0,
-      "published": "2026-11-28T15:45:00+00:00",
+      "published": "2026-11-28T17:30:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-64adc4ad8142beced1",
-      "title": "Jetzt für alle! adidas Black Friday Sale mit bis zu 50% Rabatt auf ausgewählte Artikel 🔥",
-      "kind": "Coupons",
-      "reward": "50 %",
-      "url": "https://www.dealdoktor.de/adidas-black-friday/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/adidas-black-friday/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/11/Bildschirmfoto_2026-11-20_um_10.26.52-750x390.jpg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-11-28T14:00:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-357fce73c644c8faf4",
-      "title": "mömax versandkostenfrei: kostenloser Möbel-Versand ohne Mindestbestellwert",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/moemax-versandkostenfrei-aktion/1564451",
+      "id": "public-d5931a00195bc0ad02",
+      "title": "*KNALLER* 💥📺 Magenta TV Gutscheincode: Streaming-Bundles ab effektiv 7,21€/Monat + bis zu 45€ Cashback – Netflix, Disney & mehr zum Bestpreis 🍿🔥",
+      "kind": "Cashback",
+      "reward": "Cashback",
+      "url": "https://www.monsterdealz.de/medien-streaming/magentatv/1380470",
       "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/moemax-versandkostenfrei-aktion/1564451",
+      "sourceUrl": "https://www.monsterdealz.de/medien-streaming/magentatv/1380470",
       "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/11/moemax-versandkostenfrei-aktion-600x400.jpg",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/11/magentatv-megastream-black-week-17-50-600x400.jpg",
       "stores": [],
-      "facts": [],
+      "facts": [
+        "💶 Cashback: 25€ bis 45€ über LogiTel – der MegaStream kommt zur Black Week mit 30€ Cashback und 25€ Grundgebühr auf effektiv 17,50€",
+        "📺 MagentaTV MegaStream – effektiv 17,50€/Monat (Black Week, 30€ Cashback)",
+        "🎁 Bonus: 25€ bis 45€ Cashback – erste Telekom-Rechnung bei Logitel einreichen",
+        "3️⃣ Den Cashback nach den Vorgaben von LogiTel beantragen – je nach Paket gibt es 25€ bis 45€ zurück aufs Konto.",
+        "❓ Gibt es aktuell einen Magenta TV Gutscheincode? Einen klassischen Code zum Einlösen bietet die Telekom nur selten an. Günstiger fahrt ihr mit den laufenden Aktions-Bundles ab effektiv 7,21€/Monat plus Cashback.",
+        "❓ Funktioniert ein Magenta TV Rabattcode oder Magenta TV Gutschein Code? Aktuell ist kein Rabattcode nötig – der Vorteil steckt in den 6 Freimonaten plus 25€ bis 45€ Cashback über LogiTel."
+      ],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
-      "amountCents": 0,
-      "published": "2026-11-28T14:49:09+00:00",
+      "amountCents": 4500,
+      "published": "2026-11-28T21:44:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-5c3017d62ea7b923e6",
+      "title": "*ANKÜNDIGUNG* Frosch Limone All-in-1 Spülmaschinen-Gel gratis testen bei dm",
+      "kind": "Gratis testen",
+      "reward": "100 %",
+      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/frosch-spuelmaschinen-gel-all-in-1-gratis-testen-dm/1634330",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/frosch-spuelmaschinen-gel-all-in-1-gratis-testen-dm/1634330",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/11/frosch-spuelmaschinen-gel-all-in-1-limone-gratis-600x600.jpg",
+      "stores": [
+        "dm",
+        "Rossmann"
+      ],
+      "facts": [
+        "💡 Besonderheit: Geld-zurück-Aktion – max. 1 Teilnahme pro Person und Kassenbon, insgesamt begrenzt auf 15.000 Teilnahmen",
+        "🏪 Gilt die Aktion auch bei Rossmann oder im Supermarkt? Nein, laut Teilnahmehinweis gelten nur Käufe bei dm – im dm-Onlineshop oder in den dm-Märkten.",
+        "💶 Wie viel Geld bekomme ich zurück? Erstattet wird der Kaufpreis, maximal 6,95€. Mehr als eine Teilnahme pro Person und Kassenbon ist nicht möglich.",
+        "⏳ Kann die Aktion vorzeitig enden? Ja, sie ist auf insgesamt 15.000 Teilnahmen begrenzt. Ist das Kontingent erschöpft, ist keine Teilnahme mehr möglich."
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "2027-01-07",
+      "amountCents": 0,
+      "published": "2026-11-28T18:11:59+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Haushalt",
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
