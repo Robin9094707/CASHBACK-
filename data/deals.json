@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T23:39:16.239614+00:00",
-  "lastSuccessAt": "2026-11-28T23:39:16.239614+00:00",
+  "generatedAt": "2026-11-29T07:21:07.508502+00:00",
+  "lastSuccessAt": "2026-11-29T07:21:07.508502+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 34,
-      "updatedAt": "2026-11-28T23:39:16.239614+00:00"
+      "updatedAt": "2026-11-29T07:21:07.508502+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
-      "count": 10,
-      "updatedAt": "2026-11-28T23:39:16.239614+00:00"
+      "count": 11,
+      "updatedAt": "2026-11-29T07:21:07.508502+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-11-28T23:39:16.239614+00:00"
+      "updatedAt": "2026-11-29T07:21:07.508502+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2026-11-28T23:39:16.239614+00:00"
+      "count": 4,
+      "updatedAt": "2026-11-29T07:21:07.508502+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-11-28T23:39:16.239614+00:00"
+      "updatedAt": "2026-11-29T07:21:07.508502+00:00"
     }
   ],
   "deals": [
@@ -934,6 +934,30 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
+      "id": "public-a58098f138114c08b3",
+      "title": "Kaufe 2 Dusch Das oder 2 Artikel von L'Oréal Men Expert und erhalte jeweils einen Artikel der Serie gratis on top + Paybackpunkte [Edeka Südwest - ggf personalisiert? ]",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/user-deals/kaufe-2-dusch-das-oder-2-artikel-von-loreal-men-expert-und-erhalte-jeweils-einen-artikel-der-serie-gratis-on-top-paybackpunkte-edeka-suedwest-ggf-personalisiert/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/kaufe-2-dusch-das-oder-2-artikel-von-loreal-men-expert-und-erhalte-jeweils-einen-artikel-der-serie-gratis-on-top-paybackpunkte-edeka-suedwest-ggf-personalisiert/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/11/0e4cc23c021caeb66cf0a8bbcaf8c9417bc1724ef0b026c25f38bc0e84eff2c8-300x300.jpg",
+      "stores": [
+        "EDEKA"
+      ],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-11-29T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Drogerie",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-cc80e4e705fab89322",
       "title": "Gratis 2 Dosen Anheuser Busch Bud in der Logo App",
       "kind": "Gratisartikel",
@@ -1206,6 +1230,55 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-11-28T17:30:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-ea8d16b8c54e4f0616",
+      "title": "Amazon Retourenkauf: 15% Rabatt auf ausgewählte Retouren an der Kasse",
+      "kind": "Coupons",
+      "reward": "15 %",
+      "url": "https://www.monsterdealz.de/shopping/amazon-retourenkauf/1123750",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/shopping/amazon-retourenkauf/1123750",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/11/amazon-retourenkauf-15-prozent-black-week-2026-600x400.jpg",
+      "stores": [
+        "Amazon"
+      ],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-11-29T06:44:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-bbbb827b8207f5347e",
+      "title": "⏰ XTB Gratis-Aktie: kostenlose Porsche-Aktie für Neukunden ab 50€ Einzahlung",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.monsterdealz.de/finanzen-sparen/girokonto-tagesgeld/xtb-gratis-porsche-aktie/1621964",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/finanzen-sparen/girokonto-tagesgeld/xtb-gratis-porsche-aktie/1621964",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/11/porscheaktie-600x302.jpg",
+      "stores": [],
+      "facts": [
+        "💡 Besonderheit: Teilnahmebedingungen in der XTB-App bestätigen und 50€ einzahlen – beides binnen 7 Tagen ( Aktionsbedingungen bei XTB )",
+        "2️⃣ In der XTB Mobile App den Teilnahmebedingungen zustimmen."
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-11-29T06:22:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
