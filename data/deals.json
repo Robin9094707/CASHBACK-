@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T00:08:19.994602+00:00",
-  "lastSuccessAt": "2026-11-30T00:08:19.994602+00:00",
+  "generatedAt": "2026-11-30T08:13:11.986111+00:00",
+  "lastSuccessAt": "2026-11-30T08:13:11.986111+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 33,
-      "updatedAt": "2026-11-30T00:08:19.994602+00:00"
+      "updatedAt": "2026-11-30T08:13:11.986111+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
-      "count": 10,
-      "updatedAt": "2026-11-30T00:08:19.994602+00:00"
+      "count": 11,
+      "updatedAt": "2026-11-30T08:13:11.986111+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
-      "count": 3,
-      "updatedAt": "2026-11-30T00:08:19.994602+00:00"
+      "count": 5,
+      "updatedAt": "2026-11-30T08:13:11.986111+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 4,
-      "updatedAt": "2026-11-30T00:08:19.994602+00:00"
+      "count": 5,
+      "updatedAt": "2026-11-30T08:13:11.986111+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-11-30T00:08:19.994602+00:00"
+      "updatedAt": "2026-11-30T08:13:11.986111+00:00"
     }
   ],
   "deals": [
@@ -908,6 +908,28 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
+      "id": "public-bb877361821585ce37",
+      "title": "Letzter Tag! 💥 User-Deals-Challenge 2026: Sichert euch BestChoice-Gutscheine!",
+      "kind": "Coupons",
+      "reward": "Coupons",
+      "url": "https://www.dealdoktor.de/user-deals-challenge-2026/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals-challenge-2026/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/10/User_Deals_Challenge_November_1200x1200-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-11-30T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-c197c07c40095f53ae",
       "title": "SimplyV gratis testen! 😀 333 Einlösungen täglich!",
       "kind": "Gratis testen",
@@ -1132,6 +1154,53 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
+      "id": "public-aa2087ea4773cd5011",
+      "title": "Aktion Mensch bunte Black Week: 1 Los kaufen und ein Gratis-Los extra bekommen (Wert: mind. 6€)",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/aktion-mensch-black-friday/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/aktion-mensch-black-friday/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2024/11/Aktion_Mensch_2.png",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-11-30T08:00:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-8d5609b90d49fe5f6b",
+      "title": "Letzter Tag! 😎 WhatsApp-Gutschein-Drops: Jeden Tag ein BestChoice-Gutschein – bis Ende November",
+      "kind": "Coupons",
+      "reward": "Coupons",
+      "url": "https://www.dealdoktor.de/whatsapp-gutschein-drops/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/whatsapp-gutschein-drops/",
+      "conditionsUrl": "",
+      "image": "",
+      "stores": [],
+      "facts": [
+        "Codewort eintragen: Im täglichen Drop-Beitrag findet ihr das Codewort des Tages und den Link zum Teilnahmeformular. Tragt dort eure E-Mail-Adresse und das Codewort bis 23:59 Uhr ein, fertig.",
+        "🍀 Auslosung: Am nächsten Morgen losen wir unter allen Teilnahmen mit dem richtigen Codewort aus."
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-11-30T07:46:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-79e502f6940ad2c0e4",
       "title": "Black Friday Kracher 🧨 Flexibel im Vodafone-Netz: 45GB bis 100GB 5G ab 6,99€ – monatlich kündbar + 15€ Amazon-Gutschein + keine Anschlussgebühr",
       "kind": "Coupons",
@@ -1152,31 +1221,6 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-11-29T19:15:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-8d5609b90d49fe5f6b",
-      "title": "WhatsApp-Gutschein-Drops: Jeden Tag ein BestChoice-Gutschein – bis Ende November",
-      "kind": "Coupons",
-      "reward": "Coupons",
-      "url": "https://www.dealdoktor.de/whatsapp-gutschein-drops/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/whatsapp-gutschein-drops/",
-      "conditionsUrl": "",
-      "image": "",
-      "stores": [],
-      "facts": [
-        "Codewort eintragen: Im täglichen Drop-Beitrag findet ihr das Codewort des Tages und den Link zum Teilnahmeformular. Tragt dort eure E-Mail-Adresse und das Codewort bis 23:59 Uhr ein, fertig.",
-        "🍀 Auslosung: Am nächsten Morgen losen wir unter allen Teilnahmen mit dem richtigen Codewort aus."
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-11-29T18:45:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
@@ -1204,6 +1248,84 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-11-29T18:30:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-3b6ee4cd022ed70851",
+      "title": "TOM TAILOR Cyber Monday: 25 % auf alles mit Gutscheincode",
+      "kind": "Coupons",
+      "reward": "25 %",
+      "url": "https://www.monsterdealz.de/mode-beauty/kleidung-schuhe/tom-tailor-cyber-monday-25-prozent/1633822",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/mode-beauty/kleidung-schuhe/tom-tailor-cyber-monday-25-prozent/1633822",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/11/tom-tailor-cyber-monday-25-prozent-600x400.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-11-30T08:11:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-b6896bd03ecf282132",
+      "title": "REWE Adventskalender 2026: täglich Bonus-Coupons in der REWE App ab 1. Dezember",
+      "kind": "Coupons",
+      "reward": "Coupons",
+      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/gutscheine-rabatte/rewe-bonus-adventskalender-2026/1634772",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/gutscheine-rabatte/rewe-bonus-adventskalender-2026/1634772",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/11/rewe-bonus-adventskalender-2026-600x400.jpg",
+      "stores": [
+        "REWE"
+      ],
+      "facts": [
+        "📱 Teilnahme: über die App „REWE – Supermarkt“ für iOS und Android, mit REWE Bonus",
+        "💶 Kostet die Teilnahme etwas? Nein, das Öffnen der Türchen ist kostenlos."
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-11-30T06:55:41+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-d5931a00195bc0ad02",
+      "title": "*KNALLER* 💥📺 Magenta TV Gutscheincode: Streaming-Bundles ab effektiv 7,21€/Monat + bis zu 45€ Cashback – Netflix, Disney & mehr zum Bestpreis 🍿🔥",
+      "kind": "Cashback",
+      "reward": "Cashback",
+      "url": "https://www.monsterdealz.de/medien-streaming/magentatv/1380470",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/medien-streaming/magentatv/1380470",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/11/magentatv-megastream-black-week-17-50-600x400.jpg",
+      "stores": [],
+      "facts": [
+        "💶 Cashback: 25€ bis 45€ über LogiTel – der MegaStream kommt zur Black Week mit 30€ Cashback und 25€ Grundgebühr auf effektiv 17,50€",
+        "📺 MagentaTV MegaStream – effektiv 17,50€/Monat (Black Week, 30€ Cashback)",
+        "🎁 Bonus: 25€ bis 45€ Cashback – erste Telekom-Rechnung bei Logitel einreichen",
+        "3️⃣ Den Cashback nach den Vorgaben von LogiTel beantragen – je nach Paket gibt es 25€ bis 45€ zurück aufs Konto.",
+        "❓ Gibt es aktuell einen Magenta TV Gutscheincode? Einen klassischen Code zum Einlösen bietet die Telekom nur selten an. Günstiger fahrt ihr mit den laufenden Aktions-Bundles ab effektiv 7,21€/Monat plus Cashback.",
+        "❓ Funktioniert ein Magenta TV Rabattcode oder Magenta TV Gutschein Code? Aktuell ist kein Rabattcode nötig – der Vorteil steckt in den 6 Freimonaten plus 25€ bis 45€ Cashback über LogiTel."
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 4500,
+      "published": "2026-11-30T06:33:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
@@ -1248,59 +1370,6 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-11-29T20:52:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-d5931a00195bc0ad02",
-      "title": "*KNALLER* 💥📺 Magenta TV Gutscheincode: Streaming-Bundles ab effektiv 7,21€/Monat + bis zu 45€ Cashback – Netflix, Disney & mehr zum Bestpreis 🍿🔥",
-      "kind": "Cashback",
-      "reward": "Cashback",
-      "url": "https://www.monsterdealz.de/medien-streaming/magentatv/1380470",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/medien-streaming/magentatv/1380470",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/11/magentatv-megastream-black-week-17-50-600x400.jpg",
-      "stores": [],
-      "facts": [
-        "💶 Cashback: 25€ bis 45€ über LogiTel – der MegaStream kommt zur Black Week mit 30€ Cashback und 25€ Grundgebühr auf effektiv 17,50€",
-        "📺 MagentaTV MegaStream – effektiv 17,50€/Monat (Black Week, 30€ Cashback)",
-        "🎁 Bonus: 25€ bis 45€ Cashback – erste Telekom-Rechnung bei Logitel einreichen",
-        "3️⃣ Den Cashback nach den Vorgaben von LogiTel beantragen – je nach Paket gibt es 25€ bis 45€ zurück aufs Konto.",
-        "❓ Gibt es aktuell einen Magenta TV Gutscheincode? Einen klassischen Code zum Einlösen bietet die Telekom nur selten an. Günstiger fahrt ihr mit den laufenden Aktions-Bundles ab effektiv 7,21€/Monat plus Cashback.",
-        "❓ Funktioniert ein Magenta TV Rabattcode oder Magenta TV Gutschein Code? Aktuell ist kein Rabattcode nötig – der Vorteil steckt in den 6 Freimonaten plus 25€ bis 45€ Cashback über LogiTel."
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 4500,
-      "published": "2026-11-29T20:33:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-bba1fb898e6eb072fd",
-      "title": "🔥 waipu.tv Cyber Week: 10 Monate 50 % Rabatt auf alle Jahrespakete, auch mit Stick oder Box",
-      "kind": "Coupons",
-      "reward": "50 %",
-      "url": "https://www.monsterdealz.de/medien-streaming/waipu-tv-cyber-week-50-prozent-rabatt/1625102",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/medien-streaming/waipu-tv-cyber-week-50-prozent-rabatt/1625102",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/11/waipu-tv-cyber-week-banner-600x300.jpg",
-      "stores": [],
-      "facts": [
-        "3️⃣ Registrieren und bestellen – der Rabatt ist im Preis bereits eingerechnet."
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-11-29T20:11:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
