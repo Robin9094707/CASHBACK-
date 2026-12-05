@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T19:01:43.450512+00:00",
-  "lastSuccessAt": "2026-12-04T19:01:43.450512+00:00",
+  "generatedAt": "2026-12-05T02:25:25.153693+00:00",
+  "lastSuccessAt": "2026-12-05T02:25:25.153693+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 29,
-      "updatedAt": "2026-12-04T19:01:43.450512+00:00"
+      "updatedAt": "2026-12-05T02:25:25.153693+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 10,
-      "updatedAt": "2026-12-04T19:01:43.450512+00:00"
+      "updatedAt": "2026-12-05T02:25:25.153693+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-04T19:01:43.450512+00:00"
+      "updatedAt": "2026-12-05T02:25:25.153693+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 4,
-      "updatedAt": "2026-12-04T19:01:43.450512+00:00"
+      "count": 3,
+      "updatedAt": "2026-12-05T02:25:25.153693+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2026-12-04T19:01:43.450512+00:00"
+      "count": 3,
+      "updatedAt": "2026-12-05T02:25:25.153693+00:00"
     }
   ],
   "deals": [
@@ -809,6 +809,28 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
+      "id": "public-0bb8bc5ad7afba905f",
+      "title": "🎄 CHIP Adventskalender: Website X5 Go 2026.3 kostenlos herunterladen",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/user-deals/chip-adventskalender-website-x5-go-2026-3-kostenlos-herunterladen/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/chip-adventskalender-website-x5-go-2026-3-kostenlos-herunterladen/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/d4c6f6653c49c83ff2b6efb866a52bacccc9da3a1c5fa5946c9453b15d555e3f-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-05T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-7177a4a0ec228e2f68",
       "title": "Linosan - Hautpflege - kostenlose Probe bestellbar!",
       "kind": "Gratisartikel",
@@ -985,39 +1007,6 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-a6f2c6875e25221fc3",
-      "title": "TENA gratis testen! 😀",
-      "kind": "Gratis testen",
-      "reward": "100 %",
-      "url": "https://www.dealdoktor.de/user-deals/tena-gratis-testen-geld-zurueck-auf-30-000-produkte-sichern/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/tena-gratis-testen-geld-zurueck-auf-30-000-produkte-sichern/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/08/bb26d3d2d69e78a16aae2b846033458ab6f1e0dfab6efa60b4dc966396885e1f-300x300.jpg",
-      "stores": [
-        "dm",
-        "Rossmann",
-        "Lidl",
-        "Aldi",
-        "Netto",
-        "REWE",
-        "EDEKA",
-        "Kaufland",
-        "Müller",
-        "Amazon"
-      ],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-04T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Drogerie",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
       "id": "public-6deae20a096b6aefc6",
       "title": "*ENDET* Günstiger & ohne Anschlusspreis! Monatlich kündbare 200GB Telekom Allnet Flat für mtl. 16,99€ + GRATIS waipu.tv Comfort (freenet)",
       "kind": "Gratisartikel",
@@ -1034,6 +1023,28 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-04T18:30:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-82de71e2d7f29e22c8",
+      "title": "s.Oliver Doublesoft Wohndecke 150×200 cm + 2 Kissenhüllen gratis für 29,99€",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.monsterdealz.de/haushalt-garten/s-oliver-wohndecke-doublesoft-kissenhuellen-gratis/1638376",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/haushalt-garten/s-oliver-wohndecke-doublesoft-kissenhuellen-gratis/1638376",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/12/s-oliver-wohndecke-doublesoft-150x200-kissenhuellen-600x600.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-04T19:20:13+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
@@ -1091,48 +1102,22 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-811f15c3039f04df6b",
-      "title": "Travelcircus: Black Week Verlängerung & Travel Tuesday Deals mit Gutscheinen",
-      "kind": "Coupons",
-      "reward": "Coupons",
-      "url": "https://www.monsterdealz.de/hobby-freizeit/urlaub-reisen-hotel-fluege/travelcircus-black-week-verlaengerung-travel-tuesday-deals-mit-gutscheinen/1636664",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/hobby-freizeit/urlaub-reisen-hotel-fluege/travelcircus-black-week-verlaengerung-travel-tuesday-deals-mit-gutscheinen/1636664",
+      "id": "public-e2eae7fb2b34a5a0cc",
+      "title": "Ninja Creami im Wert von 500€ beim Kostenlos.de-Adventskalender gewinnen",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.kostenlos.de/adventskalender-tuerchen-5",
+      "source": "Kostenlos.de",
+      "sourceUrl": "https://www.kostenlos.de/adventskalender-tuerchen-5",
       "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/12/travelbanner-600x277.jpg",
+      "image": "https://www.kostenlos.de/app/uploads/2026/12/KL_Adventskalender_Tuerchen_5_1-750x300.jpg",
       "stores": [],
       "facts": [],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
       "amountCents": 0,
-      "published": "2026-12-04T15:03:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-d12277e041adaf5193",
-      "title": "Philips Ambilight-Fernseher bei MediaMarkt: OLED & QLED ab 249,99€ – plus Assassin’s-Creed-Spiel gratis",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.monsterdealz.de/elektronik-computer/tv-fernsehen/philips-fernseher-mediamarkt/1637490",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/elektronik-computer/tv-fernsehen/philips-fernseher-mediamarkt/1637490",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/12/philips-fernseher-weihnachten-wohnzimmer-600x400.jpg",
-      "stores": [],
-      "facts": [
-        "📝 Registrieren: frühestens 30 Tage nach dem Kauf, spätestens bis 14.02.2027, über die Aktionsseite von Philips . Hochladen müsst ihr die Rechnung und ein Foto vom Typenschild.",
-        "🎰 Extra: Mit der Registrierung nehmt ihr automatisch an einer wöchentlichen Verlosung teil, bei der Philips einem Teilnehmer den Kaufpreis erstattet.",
-        "⚠️ Nicht alle Größen sind dabei: 42 und 48 Zoll OLED811, 43 und 50 Zoll PQS9001 und PQS8651 sowie der 32PQS6901 nehmen laut Teilnahmebedingungen nicht teil."
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-04T12:57:00+00:00",
+      "published": "2026-12-04T23:01:58+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
