@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T21:53:05.213384+00:00",
-  "lastSuccessAt": "2026-12-05T21:53:05.213384+00:00",
+  "generatedAt": "2026-12-06T03:13:44.325905+00:00",
+  "lastSuccessAt": "2026-12-06T03:13:44.325905+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 29,
-      "updatedAt": "2026-12-05T21:53:05.213384+00:00"
+      "updatedAt": "2026-12-06T03:13:44.325905+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 13,
-      "updatedAt": "2026-12-05T21:53:05.213384+00:00"
+      "updatedAt": "2026-12-06T03:13:44.325905+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 3,
-      "updatedAt": "2026-12-05T21:53:05.213384+00:00"
+      "updatedAt": "2026-12-06T03:13:44.325905+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
       "count": 3,
-      "updatedAt": "2026-12-05T21:53:05.213384+00:00"
+      "updatedAt": "2026-12-06T03:13:44.325905+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2026-12-05T21:53:05.213384+00:00"
+      "count": 3,
+      "updatedAt": "2026-12-06T03:13:44.325905+00:00"
     }
   ],
   "deals": [
@@ -1077,6 +1077,33 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
+      "id": "public-cfeaf32aaa3953d567",
+      "title": "🎁 DealDoktor Adventskalender – Türchen 6: 500€ Amazon-Gutschein",
+      "kind": "Coupons",
+      "reward": "Coupons",
+      "url": "https://www.dealdoktor.de/adventskalender-tuerchen-06/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/adventskalender-tuerchen-06/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2025/12/Adventskalender_2026__Tuerchen-Banner_1200x630__Tuerchen_6-750x394.jpg",
+      "stores": [
+        "Amazon"
+      ],
+      "facts": [
+        "✅ Die Teilnahme ist freiwillig, die Löschung eurer Daten könnt ihr jederzeit verlangen",
+        "Jedes Türchen zählt: Für jede Teilnahme an den Türchen 1 bis 24 landet automatisch 1 Extra-Los für das iPhone in eurem Lostopf."
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-05T23:01:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-2e6e8f871bf2c587e7",
       "title": "Gratis: 3 Ausgaben Stiftung Warentest kostenlos lesen (statt 25€)",
       "kind": "Gratisartikel",
@@ -1119,35 +1146,6 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-05T18:00:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-32c6fccf6801eba1ea",
-      "title": "Ipsos iSay: Umfragen beantworten & Gutscheine verdienen!",
-      "kind": "Coupons",
-      "reward": "Coupons",
-      "url": "https://www.dealdoktor.de/ipsos-i-say/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/ipsos-i-say/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2025/01/Ipsos_iSay.jpg",
-      "stores": [
-        "Penny",
-        "Amazon"
-      ],
-      "facts": [
-        "Bei Ipsos iSay registrieren (dauert nur wenige Sekunden)",
-        "🛠 Gibt es Probleme bei der Anmeldung? Einige Nutzer berichten von Problemen bei der Eingabe der Telefonnummer während der Registrierung.",
-        "Einige Nutzer berichten von Problemen bei der Eingabe der Telefonnummer während der Registrierung."
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-05T16:30:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
@@ -1216,6 +1214,30 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-05T13:09:26+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-f2d2bbaef486430512",
+      "title": "Nikolaus-Türchen: 500€ Amazon-Gutschein bei Kostenlos.de gewinnen",
+      "kind": "Coupons",
+      "reward": "Coupons",
+      "url": "https://www.kostenlos.de/adventskalender-tuerchen-6",
+      "source": "Kostenlos.de",
+      "sourceUrl": "https://www.kostenlos.de/adventskalender-tuerchen-6",
+      "conditionsUrl": "",
+      "image": "https://www.kostenlos.de/app/uploads/2025/12/500_Amazon-Guthaben_an_Tag_6_gewinnen-750x300.jpg",
+      "stores": [
+        "Amazon"
+      ],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-05T23:01:03+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
