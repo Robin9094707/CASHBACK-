@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T18:59:17.595923+00:00",
-  "lastSuccessAt": "2026-12-17T18:59:17.595923+00:00",
+  "generatedAt": "2026-12-17T23:36:45.087051+00:00",
+  "lastSuccessAt": "2026-12-17T23:36:45.087051+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 23,
-      "updatedAt": "2026-12-17T18:59:17.595923+00:00"
+      "updatedAt": "2026-12-17T23:36:45.087051+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 11,
-      "updatedAt": "2026-12-17T18:59:17.595923+00:00"
+      "updatedAt": "2026-12-17T23:36:45.087051+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-12-17T18:59:17.595923+00:00"
+      "updatedAt": "2026-12-17T23:36:45.087051+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
       "count": 4,
-      "updatedAt": "2026-12-17T18:59:17.595923+00:00"
+      "updatedAt": "2026-12-17T23:36:45.087051+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2026-12-17T18:59:17.595923+00:00"
+      "count": 1,
+      "updatedAt": "2026-12-17T23:36:45.087051+00:00"
     }
   ],
   "deals": [
@@ -712,14 +712,14 @@
     },
     {
       "id": "public-39bd5a89b9c30028e0",
-      "title": "Kinderbüchlein mit dem Känguru gratis ins Haus",
+      "title": "Kinderbüchlein von 'Treffpunkt' gratis ins Haus",
       "kind": "Gratisartikel",
       "reward": "Gratisartikel",
       "url": "https://www.dealdoktor.de/user-deals/kinderbuechlein-mit-dem-kaenguru-gratis-ins-haus/",
       "source": "DealDoktor",
       "sourceUrl": "https://www.dealdoktor.de/user-deals/kinderbuechlein-mit-dem-kaenguru-gratis-ins-haus/",
       "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/image069-300x300.jpg",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/image071-300x300.jpg",
       "stores": [
         "Apotheke"
       ],
@@ -889,6 +889,28 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
+      "id": "public-c0d9fa1c59bb7ab5f2",
+      "title": "Christ: Bis zu 20% Gutschein im Weihnachts-Sale – z.B. ICE Watch Herrenuhr für 68,25€ (statt 100€)",
+      "kind": "Coupons",
+      "reward": "20 %",
+      "url": "https://www.dealdoktor.de/christ-weihnachts-sale/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/christ-weihnachts-sale/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Christ_Weihnachtssale-1-745x400.png",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-17T19:30:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-ff5d6bc2205ebc4fdf",
       "title": "🎁 DealDoktor Adventskalender – Türchen 17: 5x 50€ Lidl-Gutschein",
       "kind": "Coupons",
@@ -897,7 +919,7 @@
       "source": "DealDoktor",
       "sourceUrl": "https://www.dealdoktor.de/adventskalender-tuerchen-17/",
       "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2025/12/Adventskalender_2026__Tuerchen-Banner_1200x630__Tuerchen_17-750x394.jpg",
+      "image": "https://www.dealdoktor.de/app/uploads/2025/10/app_download.png",
       "stores": [
         "Lidl"
       ],
@@ -915,22 +937,46 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-a5e4354a31fd5b5a40",
-      "title": "🤩 Eff. Gratis mit Kombivorteil 📱 Neues Apple iPhone 17 Pro für 719€ + 90GB LTE/5G Allnet für 29,99€ mtl. + 100€ Wechselbonus + 0€ AG (Vodafone Smart S)",
+      "id": "public-fe876071938262dd1b",
+      "title": "⏰ *KNALLER* Consorsbank Depot eröffnen & gratis Apple Aktie sichern + 3,80% Zinsen p.a. auf Tagesgeld (für 5 Monate)",
       "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/apple-iphone-17-pro-vodafone-smart-s/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/apple-iphone-17-pro-vodafone-smart-s/",
+      "reward": "80 %",
+      "url": "https://www.monsterdealz.de/finanzen-sparen/girokonto-tagesgeld/consorsbank-depot-apple-aktie/1590883",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/finanzen-sparen/girokonto-tagesgeld/consorsbank-depot-apple-aktie/1590883",
       "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2025/10/Apple_iPhone_17_Pro_Handytarif-750x303.png",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/09/consorsbanner-600x285.jpg",
       "stores": [],
       "facts": [],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
       "amountCents": 0,
-      "published": "2026-12-17T18:09:00+00:00",
+      "published": "2026-12-17T21:12:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-9d2b05e78c34bc2fa6",
+      "title": "Apple TV (ehemals Apple TV+) 3 Monate kostenlos für Fire-TV-Nutzer",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/apple-tv-3-monate-kostenlos-fire-tv/1647372",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/apple-tv-3-monate-kostenlos-fire-tv/1647372",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/12/apple-tv-3-monate-kostenlos-fire-tv-600x600.jpg",
+      "stores": [
+        "Amazon"
+      ],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-17T20:33:12+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
@@ -961,33 +1007,8 @@
       "category": "Weitere",
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen",
       "otherSources": [
-        "MonsterDealz",
         "MonsterDealz"
       ]
-    },
-    {
-      "id": "public-2031193b7b39150442",
-      "title": "RTL+ Gutscheinkarte: 30€ Streaming-Guthaben für 24€ – alle Stufen 20% günstiger",
-      "kind": "Coupons",
-      "reward": "20 %",
-      "url": "https://www.monsterdealz.de/medien-streaming/rtl-plus-gutscheinkarte-20-prozent-rabatt/1646702",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/medien-streaming/rtl-plus-gutscheinkarte-20-prozent-rabatt/1646702",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/12/rtl-plus-gutscheinkarte-600x600.jpg",
-      "stores": [
-        "Amazon"
-      ],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-17T14:24:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
       "id": "public-4f67a3029cd69067a0",
@@ -1008,32 +1029,6 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-08T19:00:23+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-5dea120b6a5444a4e8",
-      "title": "5x 50€ Lidl-Gutschein im Wert von 250€ beim Kostenlos.de-Adventskalender gewinnen",
-      "kind": "Coupons",
-      "reward": "Coupons",
-      "url": "https://www.kostenlos.de/adventskalender-tuerchen-17",
-      "source": "Kostenlos.de",
-      "sourceUrl": "https://www.kostenlos.de/adventskalender-tuerchen-17",
-      "conditionsUrl": "",
-      "image": "https://www.kostenlos.de/app/uploads/2025/12/Slider_Tuerchen_17-750x300.jpg",
-      "stores": [
-        "Lidl"
-      ],
-      "facts": [
-        "Jedes Türchen zählt: Für jede Teilnahme an den Türchen 1 bis 24 landet automatisch 1 Extra-Los für das iPhone in eurem Lostopf."
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-16T23:01:47+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
