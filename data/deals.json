@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T18:51:52.065132+00:00",
-  "lastSuccessAt": "2026-12-18T18:51:52.065132+00:00",
+  "generatedAt": "2026-12-18T23:40:53.346018+00:00",
+  "lastSuccessAt": "2026-12-18T23:40:53.346018+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 23,
-      "updatedAt": "2026-12-18T18:51:52.065132+00:00"
+      "updatedAt": "2026-12-18T23:40:53.346018+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 10,
-      "updatedAt": "2026-12-18T18:51:52.065132+00:00"
+      "updatedAt": "2026-12-18T23:40:53.346018+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-18T18:51:52.065132+00:00"
+      "updatedAt": "2026-12-18T23:40:53.346018+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 3,
-      "updatedAt": "2026-12-18T18:51:52.065132+00:00"
+      "count": 2,
+      "updatedAt": "2026-12-18T23:40:53.346018+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
-      "count": 0,
-      "updatedAt": "2026-12-18T18:51:52.065132+00:00"
+      "count": 1,
+      "updatedAt": "2026-12-18T23:40:53.346018+00:00"
     }
   ],
   "deals": [
@@ -867,27 +867,22 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-767819797da2d5c9cd",
-      "title": "15€ BestChoice-Gutschein für das ING Business Extra-Konto (+ 3,75% Zinsen p.a. für 4 Monate)",
+      "id": "public-3639b80628aa5fa707",
+      "title": "💻 eneba: 12% Rabatt auf alle Spiele & DLCs",
       "kind": "Coupons",
-      "reward": "75 %",
-      "url": "https://www.dealdoktor.de/ing-business-extra-konto-bonus-deal/",
+      "reward": "12 %",
+      "url": "https://www.dealdoktor.de/steam-games-rabatt/",
       "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/ing-business-extra-konto-bonus-deal/",
+      "sourceUrl": "https://www.dealdoktor.de/steam-games-rabatt/",
       "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2021/11/BC_Premium_2021_blanko.jpg",
-      "stores": [
-        "Rossmann",
-        "Amazon"
-      ],
-      "facts": [
-        "Voraussetzungen laut ING: Selbstständige (z. B. Freiberufler, e.K. oder nicht eingetragene Kaufleute) oder GmbH, gGmbH, KG, OHG bzw. UG. Hauptwohnsitz in der EU oder einem EFTA-Staat, Unternehmenssitz in Deutschland und überwiegend in Deutschland tätig. e.K., GmbH, gGmbH, OHG, KG und UG müssen bei K"
-      ],
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Eneba_Gaming-Gutschein-750x361.png",
+      "stores": [],
+      "facts": [],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
       "amountCents": 0,
-      "published": "2026-12-18T16:15:37+00:00",
+      "published": "2026-12-18T19:30:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
@@ -916,10 +911,7 @@
       "verified": false,
       "cities": [],
       "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen",
-      "otherSources": [
-        "MonsterDealz"
-      ]
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
       "id": "public-c5a70b30ada4d606cd",
@@ -940,6 +932,30 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-18T16:37:43+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-5f58ec7946185a2a08",
+      "title": "9 waipu.tv-Sticks im Wert von 600€ beim Kostenlos.de-Adventskalender gewinnen",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.kostenlos.de/adventskalender-tuerchen-19",
+      "source": "Kostenlos.de",
+      "sourceUrl": "https://www.kostenlos.de/adventskalender-tuerchen-19",
+      "conditionsUrl": "",
+      "image": "https://www.kostenlos.de/app/uploads/2025/12/Kostenlos.de_Tuerchen_19-750x300.jpg",
+      "stores": [],
+      "facts": [
+        "Jedes Türchen zählt: Für jede Teilnahme an den Türchen 1 bis 24 landet automatisch 1 Extra-Los für das iPhone in eurem Lostopf."
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-18T23:01:38+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
