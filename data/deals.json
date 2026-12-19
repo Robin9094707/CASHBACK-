@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T16:59:42.839014+00:00",
-  "lastSuccessAt": "2026-12-19T16:59:42.839014+00:00",
+  "generatedAt": "2026-12-19T21:14:05.744846+00:00",
+  "lastSuccessAt": "2026-12-19T21:14:05.744846+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 23,
-      "updatedAt": "2026-12-19T16:59:42.839014+00:00"
+      "updatedAt": "2026-12-19T21:14:05.744846+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
-      "count": 12,
-      "updatedAt": "2026-12-19T16:59:42.839014+00:00"
+      "count": 11,
+      "updatedAt": "2026-12-19T21:14:05.744846+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
-      "count": 1,
-      "updatedAt": "2026-12-19T16:59:42.839014+00:00"
+      "count": 2,
+      "updatedAt": "2026-12-19T21:14:05.744846+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 1,
-      "updatedAt": "2026-12-19T16:59:42.839014+00:00"
+      "count": 2,
+      "updatedAt": "2026-12-19T21:14:05.744846+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-12-19T16:59:42.839014+00:00"
+      "updatedAt": "2026-12-19T21:14:05.744846+00:00"
     }
   ],
   "deals": [
@@ -887,44 +887,99 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-9fb47370ac78f66b5f",
-      "title": "gratis Hörbuch für Kinder ab 5 - Benja & Wuse. Essensretter auf großer Mission",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/user-deals/gratis-hoerbuch-fuer-kinder-ab-5-benja-wuse-essensretter-auf-grosser-mission/",
+      "id": "public-32c6fccf6801eba1ea",
+      "title": "Ipsos iSay: Umfragen beantworten & Gutscheine verdienen!",
+      "kind": "Coupons",
+      "reward": "Coupons",
+      "url": "https://www.dealdoktor.de/ipsos-i-say/",
       "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/gratis-hoerbuch-fuer-kinder-ab-5-benja-wuse-essensretter-auf-grosser-mission/",
+      "sourceUrl": "https://www.dealdoktor.de/ipsos-i-say/",
       "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Screenshot_2026-12-17_172633-300x300.png",
-      "stores": [],
-      "facts": [],
+      "image": "https://www.dealdoktor.de/app/uploads/2025/01/Ipsos_iSay.jpg",
+      "stores": [
+        "Penny",
+        "Amazon"
+      ],
+      "facts": [
+        "Bei Ipsos iSay registrieren (dauert nur wenige Sekunden)",
+        "🛠 Gibt es Probleme bei der Anmeldung? Einige Nutzer berichten von Problemen bei der Eingabe der Telefonnummer während der Registrierung.",
+        "Einige Nutzer berichten von Problemen bei der Eingabe der Telefonnummer während der Registrierung."
+      ],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
       "amountCents": 0,
-      "published": "2026-12-17T00:00:00+02:00",
+      "published": "2026-12-19T19:00:00+00:00",
       "verified": false,
       "cities": [],
-      "category": "Lebensmittel",
+      "category": "Weitere",
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-b50c87d873efeaf5e2",
-      "title": "⏰ waipu.tv Perfect Plus + Disney+: 10 Monate 50 % Rabatt auf die Jahrespakete – ab 9,50€/Monat",
+      "id": "public-3639b80628aa5fa707",
+      "title": "💻 eneba: 12% Rabatt auf alle Spiele & DLCs",
       "kind": "Coupons",
-      "reward": "50 %",
-      "url": "https://www.monsterdealz.de/medien-streaming/valentins-deal-waipu/1493215",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/medien-streaming/valentins-deal-waipu/1493215",
+      "reward": "12 %",
+      "url": "https://www.dealdoktor.de/steam-games-rabatt/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/steam-games-rabatt/",
       "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/12/waipu-tv-perfect-plus-disney-plus-50-prozent-600x400.jpg",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Eneba_Gaming-Gutschein-750x361.png",
       "stores": [],
       "facts": [],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
       "amountCents": 0,
-      "published": "2026-12-19T11:55:50+00:00",
+      "published": "2026-12-19T18:00:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-ab158a5a51477df6a9",
+      "title": "GRATIS meineSCHUFA kompakt Zugang für 30 Tage testen",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/gratis-meineschufa-kompakt-zugang-fuer-30-tage/1213555",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/gratis-meineschufa-kompakt-zugang-fuer-30-tage/1213555",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/10/meineschufa-kompakt-30-tage-kostenlos-600x600.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-19T20:22:26+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-e7e54a7e90851d793d",
+      "title": "Lidl Plus: 5€ Rabatt-Coupon ab 10€ Einkaufswert (personalisiert)",
+      "kind": "Coupons",
+      "reward": "Coupons",
+      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/gutscheine-rabatte/lidl-plus-5-euro-coupon/1650863",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/gutscheine-rabatte/lidl-plus-5-euro-coupon/1650863",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/12/lidl-plus-5-euro-coupon-600x400.jpg",
+      "stores": [
+        "Lidl"
+      ],
+      "facts": [
+        "💳 Kostet die Lidl Plus App etwas? Nein, App und Teilnahme an Lidl Plus sind kostenlos. Ihr braucht nur ein Konto mit Handynummer oder E-Mail-Adresse."
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-19T17:17:45+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
