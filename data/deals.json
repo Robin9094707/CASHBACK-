@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:58:46.945291+00:00",
-  "lastSuccessAt": "2026-12-19T11:58:46.945291+00:00",
+  "generatedAt": "2026-12-19T16:59:42.839014+00:00",
+  "lastSuccessAt": "2026-12-19T16:59:42.839014+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 23,
-      "updatedAt": "2026-12-19T11:58:46.945291+00:00"
+      "updatedAt": "2026-12-19T16:59:42.839014+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
-      "count": 11,
-      "updatedAt": "2026-12-19T11:58:46.945291+00:00"
+      "count": 12,
+      "updatedAt": "2026-12-19T16:59:42.839014+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
-      "count": 3,
-      "updatedAt": "2026-12-19T11:58:46.945291+00:00"
+      "count": 1,
+      "updatedAt": "2026-12-19T16:59:42.839014+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2026-12-19T11:58:46.945291+00:00"
+      "count": 1,
+      "updatedAt": "2026-12-19T16:59:42.839014+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
-      "count": 1,
-      "updatedAt": "2026-12-19T11:58:46.945291+00:00"
+      "count": 2,
+      "updatedAt": "2026-12-19T16:59:42.839014+00:00"
     }
   ],
   "deals": [
@@ -645,6 +645,50 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
+      "id": "public-bd3938b1def70c5d68",
+      "title": "kostenloses Probeset Hautpflege von SKINTEGRA!",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/user-deals/kostenloses-probeset-hautpflege-von-skintegra/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/kostenloses-probeset-hautpflege-von-skintegra/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/cb4d8cc8-9a8a-4771-b84c-b6e13e70625d-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-19T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-78ba3d92ec8aced228",
+      "title": "Moonshot EDU - gratis Brettspiel für Kinder (zur Förderung der Kreativität)",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/user-deals/moonshot-edu-gratis-brettspiel-fuer-kinder-zur-foerderung-der-kreativitaet/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/moonshot-edu-gratis-brettspiel-fuer-kinder-zur-foerderung-der-kreativitaet/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/image072-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-19T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Lebensmittel",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-a39efa78a1645723d2",
       "title": "👑 Gala 6 Ausgaben kostenlos - nur 7,95€ Versand",
       "kind": "Gratisartikel",
@@ -865,74 +909,6 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-9d5d61d399f67b1175",
-      "title": "Pixi-Bücher gratis: Finn und die Übernachtungsparty; Finn hat Diabetes",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/user-deals/pixi-buecher-gratis-finn-und-die-uebernachtungsparty-finn-hat-diabetes/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/pixi-buecher-gratis-finn-und-die-uebernachtungsparty-finn-hat-diabetes/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Pixi-Buecher_web_01aa0ddb54-300x300.jpg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-17T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-3fb9aad8a7f5670a5c",
-      "title": "🛋️ Macht’s euch gemütlich: Bis zu 60% Rabatt auf euren neuen Traum-Teppich!",
-      "kind": "Coupons",
-      "reward": "60 %",
-      "url": "https://www.dealdoktor.de/teppich-de-sale/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/teppich-de-sale/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/09/Teppiche_unter_30.jpg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-19T11:05:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-f3e1b5ceaa298d4c1a",
-      "title": "50% Rabatt auf waipu.tv Perfect Plus Prepaid: 12 Monate für 75€ | 6 Monate für 40€",
-      "kind": "Coupons",
-      "reward": "50 %",
-      "url": "https://www.dealdoktor.de/waipu-tv-perfect-plus-prepaid/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/waipu-tv-perfect-plus-prepaid/",
-      "conditionsUrl": "",
-      "image": "",
-      "stores": [
-        "Amazon"
-      ],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-19T09:15:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
       "id": "public-b50c87d873efeaf5e2",
       "title": "⏰ waipu.tv Perfect Plus + Disney+: 10 Monate 50 % Rabatt auf die Jahrespakete – ab 9,50€/Monat",
       "kind": "Coupons",
@@ -955,24 +931,30 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-b5b594f08477989699",
-      "title": "engelhorn Rabattcode: 30 % beim Christmas Shopping – Mode, Schuhe & Sport",
+      "id": "public-e60f5c86fa414a6e9a",
+      "title": "GfK Digital Trends Gewinnspiel: Wir verlosen einen 50€ Amazon.de-Gutschein",
       "kind": "Coupons",
-      "reward": "30 %",
-      "url": "https://www.monsterdealz.de/mode-beauty/kleidung-schuhe/engelhorn-rabattcode-christmas-shopping-30-prozent/1645662",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/mode-beauty/kleidung-schuhe/engelhorn-rabattcode-christmas-shopping-30-prozent/1645662",
+      "reward": "Coupons",
+      "url": "https://www.kostenlos.de/gfk-digital-trends-gewinnspiel",
+      "source": "Kostenlos.de",
+      "sourceUrl": "https://www.kostenlos.de/gfk-digital-trends-gewinnspiel",
       "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/12/engelhorn-christmas-shopping-30-prozent-code-600x400.jpg",
+      "image": "https://www.kostenlos.de/app/uploads/2026/12/GfK_Digital_Trends-Gewinnspiel-750x300.jpg",
       "stores": [
+        "Rossmann",
         "Amazon"
       ],
-      "facts": [],
+      "facts": [
+        "Teilnahmezeitraum: bis 27.12.2026",
+        "500 Punkte nach drei Wochen Teilnahme",
+        "Unseren GfK Digital Trends Bonus-Deal aufrufen und euch bei GfK Digital Trends registrieren",
+        "Die Teilnahme kostet etwas mehr Zeit als ein normales Gewinnspiel."
+      ],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
       "amountCents": 0,
-      "published": "2026-12-19T10:30:00+00:00",
+      "published": "2026-12-08T17:00:15+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
