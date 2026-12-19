@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T23:40:53.346018+00:00",
-  "lastSuccessAt": "2026-12-18T23:40:53.346018+00:00",
+  "generatedAt": "2026-12-19T05:05:22.774964+00:00",
+  "lastSuccessAt": "2026-12-19T05:05:22.774964+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 23,
-      "updatedAt": "2026-12-18T23:40:53.346018+00:00"
+      "updatedAt": "2026-12-19T05:05:22.774964+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 10,
-      "updatedAt": "2026-12-18T23:40:53.346018+00:00"
+      "updatedAt": "2026-12-19T05:05:22.774964+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-18T23:40:53.346018+00:00"
+      "updatedAt": "2026-12-19T05:05:22.774964+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-12-18T23:40:53.346018+00:00"
+      "updatedAt": "2026-12-19T05:05:22.774964+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-18T23:40:53.346018+00:00"
+      "updatedAt": "2026-12-19T05:05:22.774964+00:00"
     }
   ],
   "deals": [
@@ -645,6 +645,28 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
+      "id": "public-89e8280d763023c0cb",
+      "title": "Castello Käse gratis testen ab 01.03.2027",
+      "kind": "Gratis testen",
+      "reward": "100 %",
+      "url": "https://www.dealdoktor.de/user-deals/castello-kaese-gratis-testen-ab-01-03-2027/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/castello-kaese-gratis-testen-ab-01-03-2027/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/IMG_9589-300x300.jpeg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-19T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Lebensmittel",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-3596ea59a568a57359",
       "title": "Florette Geld-zurück-Aktion: 100% Frische-Zufriedenheit oder Kaufpreis sichern! 🥗🥬",
       "kind": "Gratis testen",
@@ -839,28 +861,6 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-17T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-571e391c16f6847e26",
-      "title": "Cash Group und Cashpool: Bei welchen Banken ihr kostenlos Geld abhebt",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/magazin/cash-group-cashpool/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/magazin/cash-group-cashpool/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/cash-group-cashpool-beitragsbild-v2-300x300.jpg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-16T00:00:00+02:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
