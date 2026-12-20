@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T21:14:05.744846+00:00",
-  "lastSuccessAt": "2026-12-19T21:14:05.744846+00:00",
+  "generatedAt": "2026-12-20T00:54:59.103237+00:00",
+  "lastSuccessAt": "2026-12-20T00:54:59.103237+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 23,
-      "updatedAt": "2026-12-19T21:14:05.744846+00:00"
+      "updatedAt": "2026-12-20T00:54:59.103237+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 11,
-      "updatedAt": "2026-12-19T21:14:05.744846+00:00"
+      "updatedAt": "2026-12-20T00:54:59.103237+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-12-19T21:14:05.744846+00:00"
+      "updatedAt": "2026-12-20T00:54:59.103237+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2026-12-19T21:14:05.744846+00:00"
+      "count": 3,
+      "updatedAt": "2026-12-20T00:54:59.103237+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2026-12-19T21:14:05.744846+00:00"
+      "count": 3,
+      "updatedAt": "2026-12-20T00:54:59.103237+00:00"
     }
   ],
   "deals": [
@@ -938,6 +938,35 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
+      "id": "public-d5931a00195bc0ad02",
+      "title": "*SUPER* 💥📺 Magenta TV Gutscheincode: Streaming-Bundles ab effektiv 7,21€/Monat + bis zu 50€ Cashback – Netflix, Disney & mehr zum Bestpreis 🍿🔥",
+      "kind": "Cashback",
+      "reward": "Cashback",
+      "url": "https://www.monsterdealz.de/medien-streaming/magentatv/1380470",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/medien-streaming/magentatv/1380470",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/12/magenta-tv-gutscheincode-50-euro-cashback-600x400.jpg",
+      "stores": [],
+      "facts": [
+        "💶 Cashback: 25€ bis 50€ über LogiTel – am meisten gibt es auf den MegaStream mit HBO Max (50€) und den SmartStream (45€)",
+        "📺 MagentaTV MegaStream – effektiv 21,25€/Monat (30€ Cashback)",
+        "📺 MagentaTV MegaStream mit HBO Max – effektiv 26,41€/Monat (50€ Cashback)",
+        "🎁 Bonus: 25€ bis 50€ Cashback – erste Telekom-Rechnung bei Logitel einreichen",
+        "3️⃣ Den Cashback nach den Vorgaben von LogiTel beantragen – je nach Paket gibt es 25€ bis 50€ zurück aufs Konto.",
+        "❓ Gibt es aktuell einen Magenta TV Gutscheincode? Einen klassischen Code zum Einlösen bietet die Telekom nur selten an. Günstiger fahrt ihr mit den laufenden Aktions-Bundles ab effektiv 7,21€/Monat plus Cashback."
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 5000,
+      "published": "2026-12-19T21:22:25+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-ab158a5a51477df6a9",
       "title": "GRATIS meineSCHUFA kompakt Zugang für 30 Tage testen",
       "kind": "Gratisartikel",
@@ -980,6 +1009,30 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-19T17:17:45+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-1199afcf7e0cdf25ff",
+      "title": "iPhone 16 am 4. Advent beim Kostenlos.de-Adventskalender gewinnen",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.kostenlos.de/adventskalender-tuerchen-20",
+      "source": "Kostenlos.de",
+      "sourceUrl": "https://www.kostenlos.de/adventskalender-tuerchen-20",
+      "conditionsUrl": "",
+      "image": "https://www.kostenlos.de/app/uploads/2025/12/iPhone_16_Tuerchen_20-750x300.jpg",
+      "stores": [],
+      "facts": [
+        "Jedes Türchen zählt: Für jede Teilnahme an den Türchen 1 bis 24 landet automatisch 1 Extra-Los für das iPhone in eurem Lostopf."
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-19T23:01:36+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
