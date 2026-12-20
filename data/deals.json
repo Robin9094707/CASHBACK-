@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T00:54:59.103237+00:00",
-  "lastSuccessAt": "2026-12-20T00:54:59.103237+00:00",
+  "generatedAt": "2026-12-20T08:04:53.721710+00:00",
+  "lastSuccessAt": "2026-12-20T08:04:53.721710+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 23,
-      "updatedAt": "2026-12-20T00:54:59.103237+00:00"
+      "updatedAt": "2026-12-20T08:04:53.721710+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
-      "count": 11,
-      "updatedAt": "2026-12-20T00:54:59.103237+00:00"
+      "count": 10,
+      "updatedAt": "2026-12-20T08:04:53.721710+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-12-20T00:54:59.103237+00:00"
+      "updatedAt": "2026-12-20T08:04:53.721710+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 3,
-      "updatedAt": "2026-12-20T00:54:59.103237+00:00"
+      "count": 4,
+      "updatedAt": "2026-12-20T08:04:53.721710+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 3,
-      "updatedAt": "2026-12-20T00:54:59.103237+00:00"
+      "updatedAt": "2026-12-20T08:04:53.721710+00:00"
     }
   ],
   "deals": [
@@ -645,6 +645,28 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
+      "id": "public-d5480f746979f71ef4",
+      "title": "🎁 CHIP Adventskalender: IObit Malware Fighter Pro 14 kostenlos als Vollversion sichern",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/user-deals/chip-adventskalender-iobit-malware-fighter-pro-14-kostenlos-als-vollversion-sichern/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/chip-adventskalender-iobit-malware-fighter-pro-14-kostenlos-als-vollversion-sichern/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/979efc478106a3604fb6484ed092e29a9839304a9aafa786a812ec53829c0c5b-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-20T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-bd3938b1def70c5d68",
       "title": "kostenloses Probeset Hautpflege von SKINTEGRA!",
       "kind": "Gratisartikel",
@@ -843,50 +865,6 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-ba267e3c6235b1b19d",
-      "title": "🔥 Ashampoo Burning Studio 2027: Kostenlose Vollversion statt 30 € sichern",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/user-deals/ashampoo-burning-studio-2027-kostenlose-vollversion-statt-30-e-sichern/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/ashampoo-burning-studio-2027-kostenlose-vollversion-statt-30-e-sichern/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Ashampoo_Burning_Studio_2027_kostenlos_entdecken-300x300.png",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-18T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Drogerie",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-3539b6167fa66a6da2",
-      "title": "Flare (FLR) gratis bei Revolut: 0,30€ oder 1,50€ für kurzes Lern-Quiz",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/user-deals/flare-flr-gratis-bei-revolut-030e-oder-150e-fuer-kurzes-lern-quiz/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/flare-flr-gratis-bei-revolut-030e-oder-150e-fuer-kurzes-lern-quiz/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/user_deals/revolut-flare-flr-quiz-gratis-300x300.jpg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-17T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
       "id": "public-32c6fccf6801eba1ea",
       "title": "Ipsos iSay: Umfragen beantworten & Gutscheine verdienen!",
       "kind": "Coupons",
@@ -938,6 +916,52 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
+      "id": "public-fe876071938262dd1b",
+      "title": "⏰ *KNALLER* Consorsbank Depot eröffnen & gratis Apple Aktie sichern + 3,80% Zinsen p.a. auf Tagesgeld (für 5 Monate)",
+      "kind": "Gratisartikel",
+      "reward": "80 %",
+      "url": "https://www.monsterdealz.de/finanzen-sparen/girokonto-tagesgeld/consorsbank-depot-apple-aktie/1590883",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/finanzen-sparen/girokonto-tagesgeld/consorsbank-depot-apple-aktie/1590883",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/09/consorsbanner-600x285.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-20T07:11:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-b5b594f08477989699",
+      "title": "engelhorn Rabattcode: 30 % beim Christmas Shopping – Mode, Schuhe & Sport",
+      "kind": "Coupons",
+      "reward": "30 %",
+      "url": "https://www.monsterdealz.de/mode-beauty/kleidung-schuhe/engelhorn-rabattcode-christmas-shopping-30-prozent/1645662",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/mode-beauty/kleidung-schuhe/engelhorn-rabattcode-christmas-shopping-30-prozent/1645662",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/12/engelhorn-christmas-shopping-30-prozent-code-600x400.jpg",
+      "stores": [
+        "Amazon"
+      ],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-20T06:30:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-d5931a00195bc0ad02",
       "title": "*SUPER* 💥📺 Magenta TV Gutscheincode: Streaming-Bundles ab effektiv 7,21€/Monat + bis zu 50€ Cashback – Netflix, Disney & mehr zum Bestpreis 🍿🔥",
       "kind": "Cashback",
@@ -983,32 +1007,6 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-19T20:22:26+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-e7e54a7e90851d793d",
-      "title": "Lidl Plus: 5€ Rabatt-Coupon ab 10€ Einkaufswert (personalisiert)",
-      "kind": "Coupons",
-      "reward": "Coupons",
-      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/gutscheine-rabatte/lidl-plus-5-euro-coupon/1650863",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/gutscheine-rabatte/lidl-plus-5-euro-coupon/1650863",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/12/lidl-plus-5-euro-coupon-600x400.jpg",
-      "stores": [
-        "Lidl"
-      ],
-      "facts": [
-        "💳 Kostet die Lidl Plus App etwas? Nein, App und Teilnahme an Lidl Plus sind kostenlos. Ihr braucht nur ein Konto mit Handynummer oder E-Mail-Adresse."
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-19T17:17:45+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
