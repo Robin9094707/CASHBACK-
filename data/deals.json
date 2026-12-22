@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T22:59:42.318700+00:00",
-  "lastSuccessAt": "2026-12-21T22:59:42.318700+00:00",
+  "generatedAt": "2026-12-22T06:40:39.899649+00:00",
+  "lastSuccessAt": "2026-12-22T06:40:39.899649+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-21T22:59:42.318700+00:00"
+      "updatedAt": "2026-12-22T06:40:39.899649+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 11,
-      "updatedAt": "2026-12-21T22:59:42.318700+00:00"
+      "updatedAt": "2026-12-22T06:40:39.899649+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-21T22:59:42.318700+00:00"
+      "updatedAt": "2026-12-22T06:40:39.899649+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 3,
-      "updatedAt": "2026-12-21T22:59:42.318700+00:00"
+      "count": 2,
+      "updatedAt": "2026-12-22T06:40:39.899649+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2026-12-21T22:59:42.318700+00:00"
+      "count": 3,
+      "updatedAt": "2026-12-22T06:40:39.899649+00:00"
     }
   ],
   "deals": [
@@ -883,22 +883,24 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-bb7f39a1dd50ad417f",
-      "title": "Herznotfall-Set der Deutschen Herzstiftung: Notfallkarten kostenlos bestellen",
+      "id": "public-124e89d5df1636607b",
+      "title": "Ninja Creami XL Eismaschine im Wert von 180€ beim Kostenlos.de-Adventskalender gewinnen",
       "kind": "Gratisartikel",
       "reward": "Gratisartikel",
-      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/herznotfall-set-herzstiftung-kostenlos/1651507",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/herznotfall-set-herzstiftung-kostenlos/1651507",
+      "url": "https://www.kostenlos.de/adventskalender-tuerchen-22",
+      "source": "Kostenlos.de",
+      "sourceUrl": "https://www.kostenlos.de/adventskalender-tuerchen-22",
       "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/12/herznotfall-set-herzstiftung-kostenlos-600x400.jpg",
+      "image": "https://www.kostenlos.de/app/uploads/2025/12/Kostenlos.de_Slider_Tuerchen_22-750x300.jpg",
       "stores": [],
-      "facts": [],
+      "facts": [
+        "Jedes Türchen zählt: Für jede Teilnahme an den Türchen 1 bis 24 landet automatisch 1 Extra-Los für das iPhone in eurem Lostopf."
+      ],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
       "amountCents": 0,
-      "published": "2026-12-21T17:15:00+00:00",
+      "published": "2026-12-21T23:01:52+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
