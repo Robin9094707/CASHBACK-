@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T21:26:12.253178+00:00",
-  "lastSuccessAt": "2026-12-22T21:26:12.253178+00:00",
+  "generatedAt": "2026-12-23T02:16:40.972756+00:00",
+  "lastSuccessAt": "2026-12-23T02:16:40.972756+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-22T21:26:12.253178+00:00"
+      "updatedAt": "2026-12-23T02:16:40.972756+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 9,
-      "updatedAt": "2026-12-22T21:26:12.253178+00:00"
+      "updatedAt": "2026-12-23T02:16:40.972756+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 3,
-      "updatedAt": "2026-12-22T21:26:12.253178+00:00"
+      "updatedAt": "2026-12-23T02:16:40.972756+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
       "count": 3,
-      "updatedAt": "2026-12-22T21:26:12.253178+00:00"
+      "updatedAt": "2026-12-23T02:16:40.972756+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
-      "count": 1,
-      "updatedAt": "2026-12-22T21:26:12.253178+00:00"
+      "count": 2,
+      "updatedAt": "2026-12-23T02:16:40.972756+00:00"
     }
   ],
   "deals": [
@@ -566,6 +566,28 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
+      "id": "public-d82cc6acb8de83ed12",
+      "title": "ZEIT leo: Gesundheits-Sonderheft (Kinder von 8-12) | 40/80 Hefte frei Haus an Schulen & Einrichtungen - gratis E-Paper für alle",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/user-deals/zeit-leo-gesundheits-sonderheft-kinder-von-8-12-40-80-hefte-frei-haus-an-schulen-einrichtungen-gratis-pdf-fuer-alle/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/zeit-leo-gesundheits-sonderheft-kinder-von-8-12-40-80-hefte-frei-haus-an-schulen-einrichtungen-gratis-pdf-fuer-alle/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/image083-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-22T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Lebensmittel",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-b314f9ae365288bbe6",
       "title": "Kalender 2027 kostenlos: Gratis bestellen oder ausdrucken",
       "kind": "Gratisartikel",
@@ -742,28 +764,6 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-11a933d3a8056f9908",
-      "title": "Bewegungsspiele für Familien + Einrichtungen gratis ins Haus",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/user-deals/bewegungsspiele-fuer-familien-einrichtungen-gratis-ins-haus/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/bewegungsspiele-fuer-familien-einrichtungen-gratis-ins-haus/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/image0777-300x300.jpg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-20T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
       "id": "public-227a1490bdafe70b16",
       "title": "🔥 164€ Ersparnis + eff. GRATIS 📱 Google Pixel 11 (256GB) für 159€ + 20GB Vodafone Allnet-Flat für 19,99€/Monat + 150€ Bonus (freenet)",
       "kind": "Gratisartikel",
@@ -906,6 +906,30 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-22T16:45:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-d4337c617f56719032",
+      "title": "Samsung Galaxy S26 beim Kostenlos.de-Adventskalender gewinnen",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.kostenlos.de/adventskalender-tuerchen-23",
+      "source": "Kostenlos.de",
+      "sourceUrl": "https://www.kostenlos.de/adventskalender-tuerchen-23",
+      "conditionsUrl": "",
+      "image": "https://www.kostenlos.de/app/uploads/2025/12/KL_Adventskalender_Tuerchen_23-750x300.jpg",
+      "stores": [],
+      "facts": [
+        "Jedes Türchen zählt: Für jede Teilnahme an den Türchen 1 bis 24 landet automatisch 1 Extra-Los für das iPhone in eurem Lostopf."
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-22T23:01:07+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
