@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T17:14:20.798847+00:00",
-  "lastSuccessAt": "2026-12-23T17:14:20.798847+00:00",
+  "generatedAt": "2026-12-23T22:53:15.489911+00:00",
+  "lastSuccessAt": "2026-12-23T22:53:15.489911+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-23T17:14:20.798847+00:00"
+      "updatedAt": "2026-12-23T22:53:15.489911+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 9,
-      "updatedAt": "2026-12-23T17:14:20.798847+00:00"
+      "updatedAt": "2026-12-23T22:53:15.489911+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-23T17:14:20.798847+00:00"
+      "updatedAt": "2026-12-23T22:53:15.489911+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 4,
-      "updatedAt": "2026-12-23T17:14:20.798847+00:00"
+      "count": 0,
+      "updatedAt": "2026-12-23T22:53:15.489911+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2026-12-23T17:14:20.798847+00:00"
+      "count": 1,
+      "updatedAt": "2026-12-23T22:53:15.489911+00:00"
     }
   ],
   "deals": [
@@ -566,6 +566,28 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
+      "id": "public-252114a3817f8f6a11",
+      "title": "RES-QR Etikettensatz fürs Auto kostenlos für alle im Feiertagsdienst",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/user-deals/res-qr-etikettensatz-fuers-auto-kostenlos-fuer-alle-im-feiertagsdienst/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/res-qr-etikettensatz-fuers-auto-kostenlos-fuer-alle-im-feiertagsdienst/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/user_deals/res-qr-etiketten-kostenlos-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-23T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-92db0a5709df698c29",
       "title": "EOFT (European Outdoor Film Festival): Best of 25 Years - Part 2 (6 Filme - Kostenlos leihen bis 28.01.27)",
       "kind": "Gratisartikel",
@@ -679,7 +701,7 @@
     },
     {
       "id": "public-dca4ad4ada252bb287",
-      "title": "🏋️ Orthomol Sport gratis testen",
+      "title": "🏋️ Orthomol Sport gratis testen (Gratisprobe)",
       "kind": "Gratis testen",
       "reward": "100 %",
       "url": "https://www.dealdoktor.de/user-deals/orthomol-sport-gratis-testen/",
@@ -744,28 +766,6 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-09c7e2dc3b66fd9ffe",
-      "title": "Angriff des Schattens - Foxfighter, Hörbuch der Baumhausbande in 5 Folgen, gratis für Kinder ab 10",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/user-deals/angriff-des-schattens-foxfighter-hoerbuch-der-baumhausbande-in-5-folgen-gratis-fuer-kinder-ab-10/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/angriff-des-schattens-foxfighter-hoerbuch-der-baumhausbande-in-5-folgen-gratis-fuer-kinder-ab-10/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/foxfighter-teil-1-mp3-thomas-schmuckert-300x300.webp",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-22T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Lebensmittel",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
       "id": "public-4a5ce290840d850fd1",
       "title": "Mit Kombi-Vorteil eff. GRATIS: Apple iPhone 18 Pro Max (256GB) für 1.069€ + 70GB LTE/5G Vodafone Allnet für 24,99€/Monat + 100€ Wechselbonus (Vodafone Smart Lite)",
       "kind": "Gratisartikel",
@@ -788,96 +788,6 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-518952767b2cfd9868",
-      "title": "sevdesk Buchhaltungssoftware 12 Monate kostenlos für FYRST-Kunden",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/sevdesk-buchhaltung-12-monate-kostenlos/1657754",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/sevdesk-buchhaltung-12-monate-kostenlos/1657754",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/12/sevdesk-buchhaltung-12-monate-kostenlos-600x400.jpg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-23T17:02:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-35b4722872647b6597",
-      "title": "Fortune Seller: Gothic-Roguelike für PC kostenlos im Epic Games Store",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/fortune-seller-kostenlos-epic-games/1657752",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/fortune-seller-kostenlos-epic-games/1657752",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/12/fortune-seller-epic-games-gratis-600x600.jpg",
-      "stores": [],
-      "facts": [
-        "🎁 Ist Fortune Seller wirklich kostenlos? Ja, im Aktionszeitraum zahlt ihr nichts. Ein Abo ist nicht nötig."
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-23T17:02:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-87979965d7f8049b13",
-      "title": "YouTube Premium über türkischen Apple-Account verlängern – mit kostenloser Kliq-Karte",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.monsterdealz.de/medien-streaming/youtube-premium-tuerkei-apple-account-kliq/1619866",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/medien-streaming/youtube-premium-tuerkei-apple-account-kliq/1619866",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/11/youtube-premium-tuerkei-kliq-600x600.jpg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-23T14:20:19+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-0263a40c2b087ad1df",
-      "title": "*GRATIS* LEGO Magazine für Kinder (5-9 Jahre)",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.monsterdealz.de/finanzen-sparen/abo-zeitschriften-magazine/lego-magazin/1352658",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/finanzen-sparen/abo-zeitschriften-magazine/lego-magazin/1352658",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/11/lego-magazine-gratis-abo-kinder-600x600.jpg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-23T14:20:15+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Lebensmittel",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
       "id": "public-dc930b3c94c4f4d83c",
       "title": "Last-Minute-Geschenk: 100€ Travelcircus Reisegutschein für nur 50€",
       "kind": "Coupons",
@@ -894,30 +804,6 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-23T13:00:21+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-d4337c617f56719032",
-      "title": "Samsung Galaxy S26 beim Kostenlos.de-Adventskalender gewinnen",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.kostenlos.de/adventskalender-tuerchen-23",
-      "source": "Kostenlos.de",
-      "sourceUrl": "https://www.kostenlos.de/adventskalender-tuerchen-23",
-      "conditionsUrl": "",
-      "image": "https://www.kostenlos.de/app/uploads/2025/12/KL_Adventskalender_Tuerchen_23-750x300.jpg",
-      "stores": [],
-      "facts": [
-        "Jedes Türchen zählt: Für jede Teilnahme an den Türchen 1 bis 24 landet automatisch 1 Extra-Los für das iPhone in eurem Lostopf."
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-22T23:01:07+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
