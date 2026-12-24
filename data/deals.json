@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T22:53:15.489911+00:00",
-  "lastSuccessAt": "2026-12-23T22:53:15.489911+00:00",
+  "generatedAt": "2026-12-24T05:58:53.849066+00:00",
+  "lastSuccessAt": "2026-12-24T05:58:53.849066+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 20,
-      "updatedAt": "2026-12-23T22:53:15.489911+00:00"
+      "updatedAt": "2026-12-24T05:58:53.849066+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
-      "count": 9,
-      "updatedAt": "2026-12-23T22:53:15.489911+00:00"
+      "count": 10,
+      "updatedAt": "2026-12-24T05:58:53.849066+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-23T22:53:15.489911+00:00"
+      "updatedAt": "2026-12-24T05:58:53.849066+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-23T22:53:15.489911+00:00"
+      "updatedAt": "2026-12-24T05:58:53.849066+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-23T22:53:15.489911+00:00"
+      "updatedAt": "2026-12-24T05:58:53.849066+00:00"
     }
   ],
   "deals": [
@@ -564,6 +564,28 @@
       "cities": [],
       "category": "Lebensmittel",
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
+    },
+    {
+      "id": "public-f43a022a1b9f93f6e8",
+      "title": "🎁 CutOut 10 Professional kostenlos statt kostenpflichtig – Bildbearbeitung als Gratis-Vollversion bei CHIP!",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/user-deals/cutout-10-professional-kostenlos-statt-kostenpflichtig-bildbearbeitung-als-gratis-vollversion-bei-chip/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/cutout-10-professional-kostenlos-statt-kostenpflichtig-bildbearbeitung-als-gratis-vollversion-bei-chip/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/1be534903cc0940793d0ff6c1ad286197f1569ee1d5a839c772d4e3d24d73fb8-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-24T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
       "id": "public-252114a3817f8f6a11",
