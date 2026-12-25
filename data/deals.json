@@ -1,43 +1,43 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T19:57:59.485445+00:00",
-  "lastSuccessAt": "2026-12-24T19:57:59.485445+00:00",
+  "generatedAt": "2026-12-25T00:12:44.391739+00:00",
+  "lastSuccessAt": "2026-12-25T00:12:44.391739+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "SPARWELT",
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
-      "count": 20,
-      "updatedAt": "2026-12-24T19:57:59.485445+00:00"
+      "count": 17,
+      "updatedAt": "2026-12-25T00:12:44.391739+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
-      "count": 12,
-      "updatedAt": "2026-12-24T19:57:59.485445+00:00"
+      "count": 11,
+      "updatedAt": "2026-12-25T00:12:44.391739+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 4,
-      "updatedAt": "2026-12-24T19:57:59.485445+00:00"
+      "updatedAt": "2026-12-25T00:12:44.391739+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 4,
-      "updatedAt": "2026-12-24T19:57:59.485445+00:00"
+      "count": 5,
+      "updatedAt": "2026-12-25T00:12:44.391739+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
-      "count": 1,
-      "updatedAt": "2026-12-24T19:57:59.485445+00:00"
+      "count": 2,
+      "updatedAt": "2026-12-25T00:12:44.391739+00:00"
     }
   ],
   "deals": [
@@ -94,31 +94,6 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
-      "id": "sparwelt-6489",
-      "title": "TULIP Bacon gratis testen",
-      "kind": "Gratis testen",
-      "source": "SPARWELT",
-      "sourceUrl": "https://www.sparwelt.de/gratis/cashback",
-      "url": "https://www.danishcrown.com/de-de/unsere-marken/tulip/aktion/",
-      "conditionsUrl": "https://www.tulip-gewinnspiel.de/teilnahmebedingungen/",
-      "image": "uploads/Gratis_generisch/Geld_zurueck_2bf5e3f4d3.jpg",
-      "stores": [],
-      "facts": [
-        "Aktionszeitraum/Kaufzeitraum: 12.10.2026 bis 24.12.2026",
-        "Aktionsprodukte: TULIP Bacon Scheiben 125g, TULIP Bacon Streifen 200g, TULIP Pancetta 2 x 75g."
-      ],
-      "purchasePeriod": "Aktionszeitraum/Kaufzeitraum: 12.10.2026 bis 24.12.2026",
-      "purchaseEnd": "2026-12-24",
-      "deadline": "",
-      "reward": "100 %",
-      "amountCents": 0,
-      "published": "2026-10-12T11:33:41.920Z",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
-    },
-    {
       "id": "sparwelt-6367",
       "title": "Zewa Wisch&Weg Smart: Gratis testen",
       "kind": "Gratis testen",
@@ -142,32 +117,6 @@
       "verified": false,
       "cities": [],
       "category": "Haushalt",
-      "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
-    },
-    {
-      "id": "sparwelt-6312",
-      "title": "yfood kaufen, Geld zurück bekommen",
-      "kind": "Gratis testen",
-      "source": "SPARWELT",
-      "sourceUrl": "https://www.sparwelt.de/gratis/cashback",
-      "url": "https://yfood-gratis-testen.de/",
-      "conditionsUrl": "https://yfood-gratis-testen.de/tnb",
-      "image": "uploads/Gratis_generisch/Geld_zurueck_2bf5e3f4d3.jpg",
-      "stores": [],
-      "facts": [
-        "Aktionszeitraum/Kaufzeitraum: 28.09.2026 bis 24.12.2026",
-        "Aktionsprodukte: Klassische & Standard-Drinks: Smooth Vanilla, Classic Choco, Cold Brew Coffee, Fresh Berry, Apple Cinnamon, Happy Banana, Crazy Coconut, Salted Caramel, Heavenly Hazelnut, Creamy Cookie, White Choco, Milk Choco, Dark Choco. Fruity-Reihe: Fruity Mango, Fruity Strawberry, Fruity Peach, Fruity Cherry, Fruity Lemon, Fruity Orange, Frui",
-        "Limit: Die Aktion ist begrenzt auf insgesamt 50.000 Teilnahmen und 555 Teilnahmen am Tag."
-      ],
-      "purchasePeriod": "Aktionszeitraum/Kaufzeitraum: 28.09.2026 bis 24.12.2026",
-      "purchaseEnd": "2026-12-24",
-      "deadline": "",
-      "reward": "100 %",
-      "amountCents": 0,
-      "published": "2026-09-28T05:55:54.315Z",
-      "verified": false,
-      "cities": [],
-      "category": "Lebensmittel",
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
@@ -273,32 +222,6 @@
       "verified": false,
       "cities": [],
       "category": "Weitere",
-      "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
-    },
-    {
-      "id": "sparwelt-6705",
-      "title": "JACOBS Kaffee: 2 kaufen, 1x Cashback",
-      "kind": "Cashback",
-      "source": "SPARWELT",
-      "sourceUrl": "https://www.sparwelt.de/gratis/cashback",
-      "url": "https://www.jacobskaffee.de/aktionen/weihnachten-cashback/",
-      "conditionsUrl": "https://www.jacobskaffee.de/aktionen/weihnachten-cashback/teilnahmebedingungen/",
-      "image": "uploads/Gratis_generisch/Cashback_Rabatt_cd38c34a76.jpg",
-      "stores": [],
-      "facts": [
-        "Aktionszeitraum/Kaufzeitraum: 01.11. bis 24.12.2026.",
-        "Aktionsprodukte: JACOBS 3in1 Spekulatius 10er Sticks, JACOBS Ganze Bohne Crema 200g, JACOBS Filterkaffee Klassisch 200g, JACOBS Filterkaffee Gebrannte Mandeln 225g.",
-        "Wichtig: Erstattet wird der Kaufpreis des günstigeren der beiden gekauften Aktionsprodukte. Die Erstattung erfolgt einmalig pro Haushalt. Die Aktion ist nicht mit anderen Rabatt-, Cashback-, Gutschein- oder Geld-zurück-Aktionen von JDE kombinierbar."
-      ],
-      "purchasePeriod": "Aktionszeitraum/Kaufzeitraum: 01.11. bis 24.12.2026.",
-      "purchaseEnd": "2026-12-24",
-      "deadline": "",
-      "reward": "Cashback",
-      "amountCents": 0,
-      "published": "2026-11-02T10:06:21.881Z",
-      "verified": false,
-      "cities": [],
-      "category": "Lebensmittel",
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
@@ -610,30 +533,6 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-dce8fbcf5bdbee7a0c",
-      "title": "Netto MD App: gratis Mandeln!",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/user-deals/netto-md-app-gratis-mandeln/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/netto-md-app-gratis-mandeln/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Screenshot_20261224-092010-300x300.jpg",
-      "stores": [
-        "Netto"
-      ],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-24T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
       "id": "public-d39e78d77e29b20d6e",
       "title": "Milka „Gratis schenken“: Sag es mit Milka Pralinen gratis testen! 😀🍫",
       "kind": "Gratis testen",
@@ -653,30 +552,6 @@
       "verified": false,
       "cities": [],
       "category": "Lebensmittel",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-1f8ef50df6ab23a2de",
-      "title": "Penny-App: gratis Flasche Paradiso Multivitamin-Saft! MEW €5",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/user-deals/penny-app-gratis-flasche-paradiso-multivitamin-saft-mew-e5/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/penny-app-gratis-flasche-paradiso-multivitamin-saft-mew-e5/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Screenshot_20261224-090753_Penny-300x300.jpg",
-      "stores": [
-        "Penny"
-      ],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-24T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
@@ -701,52 +576,6 @@
       "verified": false,
       "cities": [],
       "category": "Lebensmittel",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-71cdc0dfeaa67614fd",
-      "title": "Nur heute! Edeka-App: gratis Schokolade! MEW €10",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/user-deals/nur-heute-edeka-app-gratis-schokolade-mew-e10/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/nur-heute-edeka-app-gratis-schokolade-mew-e10/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Screenshot_20261224-084624_Edeka-300x300.jpg",
-      "stores": [
-        "EDEKA"
-      ],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-24T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-546a46f678d866f42e",
-      "title": "Tulip Bacon oder Pancetta gratis testen! 🥓",
-      "kind": "Gratis testen",
-      "reward": "100 %",
-      "url": "https://www.dealdoktor.de/user-deals/tulip-gratis-testen-ab-12-10-2026/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/tulip-gratis-testen-ab-12-10-2026/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/10/c92f148d5b5de3c36902e73392530e4005c78ca7d003ae2ad548fab29d74b7a6-300x300.jpg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "Aktionszeitraum: 12.10.2026 – 24.12.2026",
-      "purchaseEnd": "2026-12-24",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-24T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
@@ -827,6 +656,72 @@
       "sourceUrl": "https://www.dealdoktor.de/user-deals/gratis-kaffee-fuer-alle-in-uniform-bzw-mit-dienstausweis-nur-an-weihnachten-nur-bei-yormas/",
       "conditionsUrl": "",
       "image": "https://www.dealdoktor.de/app/uploads/2026/12/6da1af91f02b38025516d2015bc04f44ab0f8ac1822185aa01f494e4612861e3-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-23T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-16dc2caed501d43288",
+      "title": "c’t Notfall-Windows Anleitung als PDF gratis nur heute!",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/user-deals/ct-notfall-windows-anleitung-als-pdf-gratis-nur-heute/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/ct-notfall-windows-anleitung-als-pdf-gratis-nur-heute/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/94a5b027b8bebc886772c84588d434dc38d512e628ea8e85eb61e53ee3fc283c-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-23T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-4b7e75ce39b2b0bb10",
+      "title": "🎁 Audials Vision 2027 SE kostenlos statt 20 € – KI-Videooptimierung als Gratis-Vollversion bei CHIP!",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/user-deals/audials-vision-2027-se-kostenlos-statt-20-e-ki-videooptimierung-als-gratis-vollversion-bei-chip/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/audials-vision-2027-se-kostenlos-statt-20-e-ki-videooptimierung-als-gratis-vollversion-bei-chip/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/audials_vision_2027_se_deal-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-23T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Drogerie",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-dca4ad4ada252bb287",
+      "title": "🏋️ Orthomol Sport gratis testen (Gratisprobe)",
+      "kind": "Gratis testen",
+      "reward": "100 %",
+      "url": "https://www.dealdoktor.de/user-deals/orthomol-sport-gratis-testen/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/orthomol-sport-gratis-testen/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/07/Bildschirmfoto_2026-07-23_um_07.46.48-300x300.png",
       "stores": [],
       "facts": [],
       "purchasePeriod": "",
@@ -938,6 +833,28 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
+      "id": "public-3a628473f2eed72a33",
+      "title": "TOM TAILOR Christmas Special: 30€ Rabatt ab 100€ Bestellwert mit Gutscheincode",
+      "kind": "Coupons",
+      "reward": "Coupons",
+      "url": "https://www.monsterdealz.de/mode-beauty/kleidung-schuhe/tom-tailor-christmas-special-30-euro/1656634",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/mode-beauty/kleidung-schuhe/tom-tailor-christmas-special-30-euro/1656634",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/12/tom-tailor-christmas-special-30-euro-600x400.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-24T23:05:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-0e3c518574fb3fdf75",
       "title": "Disneyland Paris Gutschein: Hotel + Frühstück + Tagesticket für 2 für 218€",
       "kind": "Coupons",
@@ -1024,6 +941,28 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-24T16:44:45+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-4e9e51e8bdb737487b",
+      "title": "iPhone 18 Pro Max beim Kostenlos.de-Adventskalender gewinnen",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.kostenlos.de/adventskalender-tuerchen-25",
+      "source": "Kostenlos.de",
+      "sourceUrl": "https://www.kostenlos.de/adventskalender-tuerchen-25",
+      "conditionsUrl": "",
+      "image": "https://www.kostenlos.de/app/uploads/2025/12/Kostenlos.de_Tuerchen_25-750x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-24T23:01:21+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
