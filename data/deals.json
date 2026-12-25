@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T19:48:41.993021+00:00",
-  "lastSuccessAt": "2026-12-25T19:48:41.993021+00:00",
+  "generatedAt": "2026-12-25T23:57:40.544865+00:00",
+  "lastSuccessAt": "2026-12-25T23:57:40.544865+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 17,
-      "updatedAt": "2026-12-25T19:48:41.993021+00:00"
+      "updatedAt": "2026-12-25T23:57:40.544865+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 13,
-      "updatedAt": "2026-12-25T19:48:41.993021+00:00"
+      "updatedAt": "2026-12-25T23:57:40.544865+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-25T19:48:41.993021+00:00"
+      "updatedAt": "2026-12-25T23:57:40.544865+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
       "count": 4,
-      "updatedAt": "2026-12-25T19:48:41.993021+00:00"
+      "updatedAt": "2026-12-25T23:57:40.544865+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-25T19:48:41.993021+00:00"
+      "updatedAt": "2026-12-25T23:57:40.544865+00:00"
     }
   ],
   "deals": [
@@ -513,6 +513,28 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
+      "id": "public-d6b8624536835e6e20",
+      "title": "Epic Store Deathloop Vollpreisspiel gratis!",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/user-deals/epic-store-deathloop-vollpreisspiel-gratis/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/epic-store-deathloop-vollpreisspiel-gratis/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/316ccca1254967564dcc3dc4589717b8bca65df33ba84b056e58e68971629845-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-25T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-701605c19609ac4467",
       "title": "Ben's Original Express-Reis gratis testen – bis zu 3,99 € zurück! 🍚",
       "kind": "Gratis testen",
@@ -757,28 +779,6 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-f43a022a1b9f93f6e8",
-      "title": "🎁 CutOut 10 Professional kostenlos statt kostenpflichtig – Bildbearbeitung als Gratis-Vollversion bei CHIP!",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/user-deals/cutout-10-professional-kostenlos-statt-kostenpflichtig-bildbearbeitung-als-gratis-vollversion-bei-chip/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/cutout-10-professional-kostenlos-statt-kostenpflichtig-bildbearbeitung-als-gratis-vollversion-bei-chip/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/1be534903cc0940793d0ff6c1ad286197f1569ee1d5a839c772d4e3d24d73fb8-300x300.jpg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-24T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
       "id": "public-4c21650dc7b4b62bbf",
       "title": "📚 Thalia Bücher-SALE bis zu 70% Rabatt – schon ab 3€",
       "kind": "Coupons",
@@ -795,6 +795,30 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-25T15:30:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-5f1fba498af4ac0993",
+      "title": "⏰ *TOP* Weight Watchers Angebot: 12 Monate mit 75% Rabatt für 6,25€/Monat",
+      "kind": "Coupons",
+      "reward": "75 %",
+      "url": "https://www.monsterdealz.de/shopping/weight-watchers/1143688",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/shopping/weight-watchers/1143688",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/09/weight-watchers-angebot-hero-0926-600x400.jpg",
+      "stores": [],
+      "facts": [
+        "📅 Aktionszeitraum: 26. Dezember 2026 bis 4. Januar 2027"
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-25T23:01:18+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
@@ -871,32 +895,6 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-25T17:50:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-d12277e041adaf5193",
-      "title": "Philips Ambilight-Fernseher bei MediaMarkt: OLED & QLED ab 269€ – plus Assassin’s-Creed-Spiel gratis",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.monsterdealz.de/elektronik-computer/tv-fernsehen/philips-fernseher-mediamarkt/1637490",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/elektronik-computer/tv-fernsehen/philips-fernseher-mediamarkt/1637490",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/12/philips-fernseher-weihnachten-wohnzimmer-600x400.jpg",
-      "stores": [],
-      "facts": [
-        "📝 Registrieren: frühestens 30 Tage nach dem Kauf, spätestens bis 14.02.2027, über die Aktionsseite von Philips . Hochladen müsst ihr die Rechnung und ein Foto vom Typenschild.",
-        "🎰 Extra: Mit der Registrierung nehmt ihr automatisch an einer wöchentlichen Verlosung teil, bei der Philips einem Teilnehmer den Kaufpreis erstattet.",
-        "⚠️ Nicht alle Größen sind dabei: 42 und 48 Zoll OLED811, 43 und 50 Zoll PQS9001 und PQS8651 sowie der 32PQS6901 nehmen laut Teilnahmebedingungen nicht teil."
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-25T14:00:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
