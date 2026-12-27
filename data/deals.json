@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T05:39:42.147382+00:00",
-  "lastSuccessAt": "2026-12-27T05:39:42.147382+00:00",
+  "generatedAt": "2026-12-27T13:09:54.057862+00:00",
+  "lastSuccessAt": "2026-12-27T13:09:54.057862+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 17,
-      "updatedAt": "2026-12-27T05:39:42.147382+00:00"
+      "updatedAt": "2026-12-27T13:09:54.057862+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 14,
-      "updatedAt": "2026-12-27T05:39:42.147382+00:00"
+      "updatedAt": "2026-12-27T13:09:54.057862+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-27T05:39:42.147382+00:00"
+      "updatedAt": "2026-12-27T13:09:54.057862+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 3,
-      "updatedAt": "2026-12-27T05:39:42.147382+00:00"
+      "count": 0,
+      "updatedAt": "2026-12-27T13:09:54.057862+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-27T05:39:42.147382+00:00"
+      "updatedAt": "2026-12-27T13:09:54.057862+00:00"
     }
   ],
   "deals": [
@@ -489,6 +489,30 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
+      "id": "public-b9221b12b14c11283a",
+      "title": "🎄 Serien für die Feiertage: Apple TV kostenlos testen + unsere Streaming-Tipps",
+      "kind": "Gratis testen",
+      "reward": "100 %",
+      "url": "https://www.dealdoktor.de/user-deals/apple-tv-gratis/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/apple-tv-gratis/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/10/Beitragsbild_Apple_TV-300x300.jpg",
+      "stores": [
+        "Amazon"
+      ],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-27T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-103aa2c2d5b3c23609",
       "title": "Wagner Pizzeria Style gratis testen: 1 Pizza gratis (bis zu 4,95€ Cashback)! 🍕😀",
       "kind": "Gratis testen",
@@ -623,30 +647,6 @@
       "verified": false,
       "cities": [],
       "category": "Lebensmittel",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-b9221b12b14c11283a",
-      "title": "🎄 Serien für die Feiertage: Apple TV kostenlos testen + unsere Streaming-Tipps",
-      "kind": "Gratis testen",
-      "reward": "100 %",
-      "url": "https://www.dealdoktor.de/user-deals/apple-tv-gratis/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/apple-tv-gratis/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/10/Beitragsbild_Apple_TV-300x300.jpg",
-      "stores": [
-        "Amazon"
-      ],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-25T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
@@ -804,97 +804,27 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-63c1da4980487871ca",
-      "title": "🎄 SharkNinja Rabattcode: 12% auf fast alles – nur bis 27.12.",
-      "kind": "Coupons",
-      "reward": "12 %",
-      "url": "https://www.dealdoktor.de/sharkninja-rabattcode/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/sharkninja-rabattcode/",
-      "conditionsUrl": "",
-      "image": "",
-      "stores": [],
-      "facts": [
-        "SharkNinja: 12% Rabatt auf fast alle Produkte Rabattcode: SPARE12 12% Rabatt auf fast alle SharkNinja Produkte Aktionszeitraum bis 27.12.2026 Ausgenommen: Accessoires und Ersatzteile Nicht kombinierbar mit anderen Aktionen wie Cashback",
-        "Aktionszeitraum bis 27.12.2026",
-        "Nicht kombinierbar mit anderen Aktionen wie Cashback"
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-26T17:15:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-fe876071938262dd1b",
-      "title": "⏰ *KNALLER* Consorsbank Depot eröffnen & gratis Apple Aktie sichern + 3,80% Zinsen p.a. auf Tagesgeld (für 5 Monate)",
-      "kind": "Gratisartikel",
-      "reward": "80 %",
-      "url": "https://www.monsterdealz.de/finanzen-sparen/girokonto-tagesgeld/consorsbank-depot-apple-aktie/1590883",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/finanzen-sparen/girokonto-tagesgeld/consorsbank-depot-apple-aktie/1590883",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/09/consorsbanner-600x285.jpg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-26T19:30:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-c2ce5fee389bf881b2",
-      "title": "🏨 Animod-Hotelgutschein 1ÜN/2P. inkl. Frühstück für 69€",
-      "kind": "Coupons",
-      "reward": "Coupons",
-      "url": "https://www.monsterdealz.de/hobby-freizeit/urlaub-reisen-hotel-fluege/animod-hotelgutschein-1uen-2p-inkl-fruehstueck-fuer-69e/1512706",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/hobby-freizeit/urlaub-reisen-hotel-fluege/animod-hotelgutschein-1uen-2p-inkl-fruehstueck-fuer-69e/1512706",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/05/nettoanimod-600x263.jpg",
-      "stores": [
-        "Netto"
-      ],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-26T19:22:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-4a31bbfc7832a82d98",
-      "title": "Samsung Galaxy S26 Ultra 256GB + gratis 43-Zoll-Smart-TV + Unlimited im o2-Netz für 44,99€/Monat (effektiv -5,51€/Monat)",
+      "id": "public-c4cb743f4289d67211",
+      "title": "Eff. GRATIS für Power-User 💪 Samsung Galaxy S26 Ultra (256GB) mit o2 Mobile Unlimited M (100Mbit/s) für 39,99€/Monat + 199,95€ Zuzahlung & GRATIS Samsung 43″ TV",
       "kind": "Gratisartikel",
       "reward": "Gratisartikel",
-      "url": "https://www.monsterdealz.de/elektronik-computer/handy-smartphone-iphone-vertrag/galaxy-s26-ultra-mit-o2-vertrag-gratis-tv/1647258",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/elektronik-computer/handy-smartphone-iphone-vertrag/galaxy-s26-ultra-mit-o2-vertrag-gratis-tv/1647258",
+      "url": "https://www.dealdoktor.de/samsung-galaxy-s26-ultra-o2-mobile-unlimited-m/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/samsung-galaxy-s26-ultra-o2-mobile-unlimited-m/",
       "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/12/samsung-s26u-sparhandy-tv-600x600.jpg",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/11/Samsung_Galaxy_S26_Ultra_Handytarif-643x400.png",
       "stores": [],
       "facts": [
-        "🛠️ Besonderheiten: 24 Monate Mindestlaufzeit, Kauf bis 15.01.2027 , TV-Registrierung bis 25.01.2027",
-        "📺 Bekomme ich den Smart-TV automatisch mit dem Handy? Nein. Der Fernseher ist eine Aktion von Samsung, nicht von Sparhandy. Ihr registriert euch nach Erhalt des Galaxy S26 Ultra bis zum 25.01.2027 unter samsung.de/power-deal-mz. Danach verschickt Samsung den TV innerhalb von bis zu 45 Werktagen."
+        "✅ Gratis 43″ Samsung-TV: Teilnahmebedingungen siehe weiter unten",
+        "Alte Aktionen anzeigen ✅ Top-Flaggschiff mit S Pen: Samsung Galaxy S26 Ultra (256GB, White) für 299€ Zuzahlung ✅Unbegrenztes 5G-Datenvolumen: Surfen ohne Limit mit bis zu 100 Mbit/s im o2-Netz ✅ 150€ Online-Bonus: Nach Upload der 2. o2-Rechnung als Cashback, Sachprämie oder Gutschein ✅ Keine Anschlu",
+        "✅ 150€ Online-Bonus: Nach Upload der 2. o2-Rechnung als Cashback, Sachprämie oder Gutschein",
+        "Wunschprämie wählen: Ihr könnt euch die 150€ entweder als Cashback auf das beim Vertragsabschluss angegebene Bankkonto auszahlen lassen oder alternativ Sachprämien bzw. MediaMarkt-Geschenkkarten wählen (hierfür muss dieselbe E-Mail-Adresse wie bei der Bestellung genutzt werden)."
       ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
+      "purchasePeriod": "Aktionszeitraum vom 17.12.2026 bis 15.01.2027",
+      "purchaseEnd": "2027-01-15",
       "deadline": "",
       "amountCents": 0,
-      "published": "2026-12-26T18:00:00+00:00",
+      "published": "2026-12-27T10:00:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
