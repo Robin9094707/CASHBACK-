@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:09:54.057862+00:00",
-  "lastSuccessAt": "2026-12-27T13:09:54.057862+00:00",
+  "generatedAt": "2026-12-27T18:51:34.231665+00:00",
+  "lastSuccessAt": "2026-12-27T18:51:34.231665+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 17,
-      "updatedAt": "2026-12-27T13:09:54.057862+00:00"
+      "updatedAt": "2026-12-27T18:51:34.231665+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
-      "count": 14,
-      "updatedAt": "2026-12-27T13:09:54.057862+00:00"
+      "count": 13,
+      "updatedAt": "2026-12-27T18:51:34.231665+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
-      "count": 1,
-      "updatedAt": "2026-12-27T13:09:54.057862+00:00"
+      "count": 2,
+      "updatedAt": "2026-12-27T18:51:34.231665+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 0,
-      "updatedAt": "2026-12-27T13:09:54.057862+00:00"
+      "count": 2,
+      "updatedAt": "2026-12-27T18:51:34.231665+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-27T13:09:54.057862+00:00"
+      "updatedAt": "2026-12-27T18:51:34.231665+00:00"
     }
   ],
   "deals": [
@@ -489,6 +489,28 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
+      "id": "public-5e96a987fe397a7333",
+      "title": "Hundefutter als Gratisprobe anfordern!",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/user-deals/hundefutterproben-als-gratisprobe-anfordern/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/hundefutterproben-als-gratisprobe-anfordern/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/HEY-HOLY-Beautiful-Bulldogs-Samples-Clean-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-27T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Tierbedarf",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-b9221b12b14c11283a",
       "title": "🎄 Serien für die Feiertage: Apple TV kostenlos testen + unsere Streaming-Tipps",
       "kind": "Gratis testen",
@@ -760,71 +782,97 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-035622b9ffb97ec74c",
-      "title": "Die Katastrophe von Ramstein – Der Podcast gratis",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/user-deals/die-katastrophe-von-ramstein-der-podcast-gratis/",
+      "id": "public-63c1da4980487871ca",
+      "title": "🎄 SharkNinja Rabattcode: 12% auf fast alles – nur bis 27.12.",
+      "kind": "Coupons",
+      "reward": "12 %",
+      "url": "https://www.dealdoktor.de/sharkninja-rabattcode/",
       "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/die-katastrophe-von-ramstein-der-podcast-gratis/",
+      "sourceUrl": "https://www.dealdoktor.de/sharkninja-rabattcode/",
       "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/ce129bf9b61eb4b1b7ef9b1029a494d1d6e205de6f737660d97f9c58e668312a-300x300.jpg",
+      "image": "",
       "stores": [],
-      "facts": [],
+      "facts": [
+        "SharkNinja: 12% Rabatt auf fast alle Produkte Rabattcode: SPARE12 12% Rabatt auf fast alle SharkNinja Produkte Aktionszeitraum bis 27.12.2026 Ausgenommen: Accessoires und Ersatzteile Nicht kombinierbar mit anderen Aktionen wie Cashback",
+        "Aktionszeitraum bis 27.12.2026",
+        "Nicht kombinierbar mit anderen Aktionen wie Cashback"
+      ],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
       "amountCents": 0,
-      "published": "2026-12-25T00:00:00+02:00",
+      "published": "2026-12-27T15:30:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-deb65a9c3a10e30cd8",
-      "title": "Rockstar Mocktail gratis testen – bis zu 3 Dosen kostenlos! 🍹",
-      "kind": "Gratis testen",
-      "reward": "100 %",
-      "url": "https://www.dealdoktor.de/user-deals/rockstar-mocktails-aktion-119-e-cashback-fuer-bis-zu-3-dosen-sichern/",
+      "id": "public-d786bcba5389c596cf",
+      "title": "LEGO Sale im Onlineshop: Bis zu 50 % Rabatt auf Star Wars, Ideas & Mario Kart",
+      "kind": "Coupons",
+      "reward": "50 %",
+      "url": "https://www.dealdoktor.de/lego-sale-im-onlineshop/",
       "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/rockstar-mocktails-aktion-119-e-cashback-fuer-bis-zu-3-dosen-sichern/",
+      "sourceUrl": "https://www.dealdoktor.de/lego-sale-im-onlineshop/",
       "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/06/6474b5cd1bf7df3013e24ad04ddb9e520d4a991b13a30f7c39e8df9400ddb455-300x300.jpg",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/lego_speed_champion-750x360.webp",
       "stores": [],
       "facts": [],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
       "amountCents": 0,
-      "published": "2026-12-25T00:00:00+02:00",
+      "published": "2026-12-27T14:00:00+00:00",
       "verified": false,
       "cities": [],
-      "category": "Lebensmittel",
+      "category": "Weitere",
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-c4cb743f4289d67211",
-      "title": "Eff. GRATIS für Power-User 💪 Samsung Galaxy S26 Ultra (256GB) mit o2 Mobile Unlimited M (100Mbit/s) für 39,99€/Monat + 199,95€ Zuzahlung & GRATIS Samsung 43″ TV",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/samsung-galaxy-s26-ultra-o2-mobile-unlimited-m/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/samsung-galaxy-s26-ultra-o2-mobile-unlimited-m/",
+      "id": "public-0e2e9b45ea854da741",
+      "title": "ZooRoyal Gutschein: 15 % Neukundenrabatt auf Tierbedarf mit Code 15-NEU",
+      "kind": "Coupons",
+      "reward": "15 %",
+      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/gutscheine-rabatte/zooroyal-gutschein-15-prozent-neukunden/1617566",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/gutscheine-rabatte/zooroyal-gutschein-15-prozent-neukunden/1617566",
       "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/11/Samsung_Galaxy_S26_Ultra_Handytarif-643x400.png",
-      "stores": [],
-      "facts": [
-        "✅ Gratis 43″ Samsung-TV: Teilnahmebedingungen siehe weiter unten",
-        "Alte Aktionen anzeigen ✅ Top-Flaggschiff mit S Pen: Samsung Galaxy S26 Ultra (256GB, White) für 299€ Zuzahlung ✅Unbegrenztes 5G-Datenvolumen: Surfen ohne Limit mit bis zu 100 Mbit/s im o2-Netz ✅ 150€ Online-Bonus: Nach Upload der 2. o2-Rechnung als Cashback, Sachprämie oder Gutschein ✅ Keine Anschlu",
-        "✅ 150€ Online-Bonus: Nach Upload der 2. o2-Rechnung als Cashback, Sachprämie oder Gutschein",
-        "Wunschprämie wählen: Ihr könnt euch die 150€ entweder als Cashback auf das beim Vertragsabschluss angegebene Bankkonto auszahlen lassen oder alternativ Sachprämien bzw. MediaMarkt-Geschenkkarten wählen (hierfür muss dieselbe E-Mail-Adresse wie bei der Bestellung genutzt werden)."
+      "image": "https://www.monsterdealz.de/app/uploads/2026/11/zooroyal-gutschein-15-neu-600x400.jpg",
+      "stores": [
+        "REWE"
       ],
-      "purchasePeriod": "Aktionszeitraum vom 17.12.2026 bis 15.01.2027",
-      "purchaseEnd": "2027-01-15",
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
       "deadline": "",
       "amountCents": 0,
-      "published": "2026-12-27T10:00:00+00:00",
+      "published": "2026-12-27T16:00:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-fc6871371789f31df1",
+      "title": "ING Direkt-Depot Bonus: 50€ BestChoice-Gutschein geschenkt",
+      "kind": "Coupons",
+      "reward": "Coupons",
+      "url": "https://www.monsterdealz.de/finanzen-sparen/bonusdeals/ing-direkt-depot-bonus/1612614",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/finanzen-sparen/bonusdeals/ing-direkt-depot-bonus/1612614",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/12/ing-direkt-depot-50-euro-bestchoice-1200x630-1-600x315.jpg",
+      "stores": [
+        "Rossmann",
+        "Amazon"
+      ],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-27T15:00:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
