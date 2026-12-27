@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T18:51:34.231665+00:00",
-  "lastSuccessAt": "2026-12-27T18:51:34.231665+00:00",
+  "generatedAt": "2026-12-27T23:49:00.245774+00:00",
+  "lastSuccessAt": "2026-12-27T23:49:00.245774+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 17,
-      "updatedAt": "2026-12-27T18:51:34.231665+00:00"
+      "updatedAt": "2026-12-27T23:49:00.245774+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 13,
-      "updatedAt": "2026-12-27T18:51:34.231665+00:00"
+      "updatedAt": "2026-12-27T23:49:00.245774+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-12-27T18:51:34.231665+00:00"
+      "updatedAt": "2026-12-27T23:49:00.245774+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2026-12-27T18:51:34.231665+00:00"
+      "count": 3,
+      "updatedAt": "2026-12-27T23:49:00.245774+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-27T18:51:34.231665+00:00"
+      "updatedAt": "2026-12-27T23:49:00.245774+00:00"
     }
   ],
   "deals": [
@@ -790,7 +790,7 @@
       "source": "DealDoktor",
       "sourceUrl": "https://www.dealdoktor.de/sharkninja-rabattcode/",
       "conditionsUrl": "",
-      "image": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2025/10/app_download.png",
       "stores": [],
       "facts": [
         "SharkNinja: 12% Rabatt auf fast alle Produkte Rabattcode: SPARE12 12% Rabatt auf fast alle SharkNinja Produkte Aktionszeitraum bis 27.12.2026 Ausgenommen: Accessoires und Ersatzteile Nicht kombinierbar mit anderen Aktionen wie Cashback",
@@ -824,6 +824,35 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-27T14:00:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-c5a5461b562da40436",
+      "title": "🔥 70€ Bonus für die kostenlose Florin+ Mastercard",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.monsterdealz.de/finanzen-sparen/bonusdeals/florin-mastercard-bonus/1610646",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/finanzen-sparen/bonusdeals/florin-mastercard-bonus/1610646",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/11/Florin_Bonus-Deal_2-600x240.jpg",
+      "stores": [
+        "Rossmann",
+        "Netto",
+        "Amazon"
+      ],
+      "facts": [
+        "Für den 50€ BestChoice-Gutschein von Florin+: Nur für Neukunden , ab 18 Jahren und mit Wohnsitz in Deutschland . Die Karteneröffnung muss im Aktionszeitraum 01.10.2026 bis 31.12.2026 liegen. Karte nach Erhalt aktivieren . Innerhalb von 28 Tagen nach Aktivierung mindestens 150€ Umsatz machen (nicht b",
+        "Die Karteneröffnung muss im Aktionszeitraum 01.10.2026 bis 31.12.2026 liegen."
+      ],
+      "purchasePeriod": "Aktionszeitraum 01.10.2026 bis 31.12.2026",
+      "purchaseEnd": "2026-12-31",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-27T19:45:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
