@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T18:58:40.640258+00:00",
-  "lastSuccessAt": "2026-12-28T18:58:40.640258+00:00",
+  "generatedAt": "2026-12-29T02:55:53.806731+00:00",
+  "lastSuccessAt": "2026-12-29T02:55:53.806731+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 17,
-      "updatedAt": "2026-12-28T18:58:40.640258+00:00"
+      "updatedAt": "2026-12-29T02:55:53.806731+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 9,
-      "updatedAt": "2026-12-28T18:58:40.640258+00:00"
+      "updatedAt": "2026-12-29T02:55:53.806731+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2026-12-28T18:58:40.640258+00:00"
+      "count": 1,
+      "updatedAt": "2026-12-29T02:55:53.806731+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2026-12-28T18:58:40.640258+00:00"
+      "count": 3,
+      "updatedAt": "2026-12-29T02:55:53.806731+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 3,
-      "updatedAt": "2026-12-28T18:58:40.640258+00:00"
+      "updatedAt": "2026-12-29T02:55:53.806731+00:00"
     }
   ],
   "deals": [
@@ -694,50 +694,76 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-2aa49ecab5b724c5eb",
-      "title": "Apple iPhone 18 Pro (256GB) für 384€ + 100GB LTE/5G Allnet für 54,99€/Monat + 150€ Wechselbonus + 150€ Cashback + gratis waipu.tv Comfort (freenet Telekom)",
-      "kind": "Cashback",
-      "reward": "Cashback",
-      "url": "https://www.dealdoktor.de/apple-iphone-18-pro-freenet-telekom/",
+      "id": "public-8f4c4f8eacdea7e1ba",
+      "title": "JETZT NOCH BESSER 😳 Tarif eff. GRATIS: Flaggschiff + 4K-Fernseher: Galaxy S26 Ultra & Samsung 43″ Mini LED TV im 50GB Vodafone-Tarif",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.dealdoktor.de/galaxy-s26-ultra-klarmobil-vodafone/",
       "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/apple-iphone-18-pro-freenet-telekom/",
+      "sourceUrl": "https://www.dealdoktor.de/galaxy-s26-ultra-klarmobil-vodafone/",
       "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Apple_iPhone_18_Pro_Handyvertrag-685x400.png",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Galaxy_S26_Ultra_mit_TV.jpg",
       "stores": [],
       "facts": [
-        "🔥 Apple iPhone 18 Pro (256GB) für 384€ + 100GB LTE/5G Allnet für 54,99€/Monat Wert des Handys: 1.349€ 150€ Wechselbonus 150€ Cashback waipu.tv Comfort gratis Gesamtkosten: 1.423,75€ (mit Bonus) => effektiv 3,11€ pro Monat",
-        "150€ Cashback",
-        "– 150€ Cashback"
+        "Samsung Galaxy S26 Ultra (256GB) + 43″ Samsung Mini LED 4K TV + 50GB 5G Allnet-Flat für 49,99€ Einmalige Zuzahlung: 99,99€ | Anschlussgebühr: 0€ Inklusive dauerhaft waipu.tv Comfort für 0€ (über 250 TV-Sender + 50 Stunden Aufnahmespeicher) solange der Tarif läuft Gratis-Zugabe: 43″ Samsung Mini LED ",
+        "Gratis-Zugabe: 43″ Samsung Mini LED 4K Smart-TV (M70H) nach Registrierung bei Samsung",
+        "Registrierung bis spätestens 25.01.2027: Nach Erhalt des Galaxy S26 Ultra meldet ihr euch auf dem Smartphone mit eurem Samsung Account an und registriert das Gerät zwischen dem 17.12.2026 und 25.01.2027 unter samsung.de/power-deal-fnkm .",
+        "Benötigte Unterlagen: Für die Registrierung braucht ihr Modellcode und IMEI des Smartphones, Bestellbestätigung und Rechnung, Lieferschein sowie ein Foto des Typenschildes (Box Label) auf dem Karton.",
+        "Versand & Bedingungen: Teilnahmeberechtigt sind ausschließlich private Endkunden ab 18 Jahren mit privater Rechnungs- und Lieferadresse in Deutschland (keine Packstationen oder Firmenadressen, max. 1 Gerät pro Person). Nach erfolgreicher Prüfung versendet Samsung den Fernseher in der Regel innerhalb",
+        "Alte Aktionen anzeigen Samsung Galaxy S26 Ultra (256GB) + 43″ Samsung Mini LED 4K TV + 50GB 5G Allnet-Flat für 49,97€ Einmalige Zuzahlung: 199,99€ | Anschlussgebühr: 0€ Inklusive dauerhaft waipu.tv Comfort für 0€ (über 250 TV-Sender + 50 Stunden Aufnahmespeicher) solange der Tarif läuft Gratis-Zugab"
       ],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
-      "amountCents": 15000,
-      "published": "2026-12-28T16:23:00+00:00",
+      "amountCents": 0,
+      "published": "2026-12-28T19:30:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-4cd546deb048365aa5",
-      "title": "📺 GRATIS TV zu Samsung Galaxy S26 Ultra & Z Fold8 (Ultra) – 65″ Mini-LED TV (Wert bis 569€) geschenkt bei MediaMarkt 🔴",
+      "id": "public-49fee8763d7c8ddae6",
+      "title": "waipu.tv Start Jahrespaket mit Stick + 1 Jahr TVdirekt gratis für 4,99€/Monat",
       "kind": "Gratisartikel",
       "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/gratis-tv-samsung-mediamarkt/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/gratis-tv-samsung-mediamarkt/",
+      "url": "https://www.monsterdealz.de/medien-streaming/waipu-tv-tvdirekt-start-jahrespaket/1608369",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/medien-streaming/waipu-tv-tvdirekt-start-jahrespaket/1608369",
       "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Samsung_TV_gratis_Banner.jpg",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/10/waipu-tv-start-tvdirekt-banner-600x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-28T21:11:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-541786c039b8a8c733",
+      "title": "Bling Mobile im Telekom-Netz 1 Monat kostenlos testen: 2GB, 20GB oder 40GB",
+      "kind": "Gratis testen",
+      "reward": "100 %",
+      "url": "https://www.monsterdealz.de/elektronik-computer/handy-smartphone-iphone-vertrag/bling-mobile-telekom-netz-kostenlos-testen/1657142",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/elektronik-computer/handy-smartphone-iphone-vertrag/bling-mobile-telekom-netz-kostenlos-testen/1657142",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/12/bling-mobile-telekom-netz-kostenlos-testen-600x400.jpg",
       "stores": [],
       "facts": [
-        "Nach Erhalt bis spätestens 18.01.2027 (Ausschlussfrist) mit eurem Samsung Account auf der Aktionsseite registrieren (IMEI + Rechnung/Bestellbestätigung hochladen)."
+        "🛠️ Besonderheiten: nur für Neukunden von Bling Mobile, Registrierung in der Bling App nötig",
+        "2️⃣ Registriert euch in der Bling App. Ein Taschengeld-Abo ist laut Bling nicht nötig."
       ],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
       "amountCents": 0,
-      "published": "2026-12-28T15:57:25+00:00",
+      "published": "2026-12-28T20:43:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
@@ -762,31 +788,6 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-28T17:33:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-9d4229f061a58b6449",
-      "title": "Alien: Isolation – Survival-Horror-Spiel für PC gratis im Epic Games Store",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/alien-isolation-gratis-epic-games-store/1662287",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/alien-isolation-gratis-epic-games-store/1662287",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/12/alien-isolation-pc-epic-games-600x600.jpg",
-      "stores": [],
-      "facts": [
-        "2️⃣ Bestätigt im Aktionszeitraum die Bestellung für 0€. Danach liegt das Spiel in eurer Bibliothek.",
-        "♾️ Darf ich Alien: Isolation nach der Aktion behalten? Ja. Wenn ihr das Spiel im Aktionszeitraum einlöst, bleibt es dauerhaft in eurem Epic-Konto."
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-28T15:59:35+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
