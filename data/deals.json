@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T21:11:22.653819+00:00",
-  "lastSuccessAt": "2026-12-29T21:11:22.653819+00:00",
+  "generatedAt": "2026-12-30T02:40:16.058399+00:00",
+  "lastSuccessAt": "2026-12-30T02:40:16.058399+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 17,
-      "updatedAt": "2026-12-29T21:11:22.653819+00:00"
+      "updatedAt": "2026-12-30T02:40:16.058399+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 9,
-      "updatedAt": "2026-12-29T21:11:22.653819+00:00"
+      "updatedAt": "2026-12-30T02:40:16.058399+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-29T21:11:22.653819+00:00"
+      "updatedAt": "2026-12-30T02:40:16.058399+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-12-29T21:11:22.653819+00:00"
+      "updatedAt": "2026-12-30T02:40:16.058399+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-29T21:11:22.653819+00:00"
+      "updatedAt": "2026-12-30T02:40:16.058399+00:00"
     }
   ],
   "deals": [
@@ -555,6 +555,28 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
+      "id": "public-d50c229f829e1a6edc",
+      "title": "Switch 2 Zero Cashback – Pepsi, Lipton, 7UP & Co. gratis testen!",
+      "kind": "Gratis testen",
+      "reward": "100 %",
+      "url": "https://www.dealdoktor.de/user-deals/switch-2-zero-cashback-pepsi-lipton-7up-co-gratis-testen/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/switch-2-zero-cashback-pepsi-lipton-7up-co-gratis-testen/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Screenshot_2026--300x300.png",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-29T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Lebensmittel",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-c0a069f4d65b13d4fa",
       "title": "LIDL App Newsletter Buttercroissant oder Apfeltasche gratis ab 10€ MEW",
       "kind": "Gratisartikel",
@@ -667,28 +689,6 @@
       "verified": false,
       "cities": [],
       "category": "Tierbedarf",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-10557f3fc7a93f278e",
-      "title": "Schwartau Fruchtaufstrich gratis testen – 100% Geld zurück! 🍓",
-      "kind": "Gratis testen",
-      "reward": "100 %",
-      "url": "https://www.dealdoktor.de/user-deals/schwartau-gratis-testen-100-cashback-auf-weniger-zucker-zero-samt-2027/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/schwartau-gratis-testen-100-cashback-auf-weniger-zucker-zero-samt-2027/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Gross_Schwartau_Fruchtaufstrich_gratis_testen-300x300.jpeg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "2027-02-28",
-      "amountCents": 0,
-      "published": "2026-12-28T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Lebensmittel",
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
