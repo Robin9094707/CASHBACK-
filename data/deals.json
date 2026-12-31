@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T19:28:32.184805+00:00",
-  "lastSuccessAt": "2026-12-30T19:28:32.184805+00:00",
+  "generatedAt": "2026-12-31T01:01:17.659928+00:00",
+  "lastSuccessAt": "2026-12-31T01:01:17.659928+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 17,
-      "updatedAt": "2026-12-30T19:28:32.184805+00:00"
+      "updatedAt": "2026-12-31T01:01:17.659928+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 11,
-      "updatedAt": "2026-12-30T19:28:32.184805+00:00"
+      "updatedAt": "2026-12-31T01:01:17.659928+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-30T19:28:32.184805+00:00"
+      "updatedAt": "2026-12-31T01:01:17.659928+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 1,
-      "updatedAt": "2026-12-30T19:28:32.184805+00:00"
+      "count": 2,
+      "updatedAt": "2026-12-31T01:01:17.659928+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2026-12-30T19:28:32.184805+00:00"
+      "updatedAt": "2026-12-31T01:01:17.659928+00:00"
     }
   ],
   "deals": [
@@ -512,7 +512,7 @@
     },
     {
       "id": "public-6c376b9c6bf0fb7aca",
-      "title": "Kostenlose Führung \"DDR-Ausstellung\" im Museum in der Kulturbrauerei am 03.01.27",
+      "title": "Kostenlose Führung \"DDR-Ausstellung\" im Museum in der Kulturbrauerei in Berlin am 03.01.27",
       "kind": "Gratisartikel",
       "reward": "Gratisartikel",
       "url": "https://www.dealdoktor.de/user-deals/kostenlose-fuehrung-ddr-ausstellung-im-museum-in-der-kulturbrauerei-am-03-01-27/",
@@ -758,8 +758,30 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
+      "id": "public-09837f2d34b5e7502b",
+      "title": "Another Crab’s Treasure (PC-Spiel) kostenlos im Epic Games Store",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/another-crabs-treasure-kostenlos-epic-games/1663727",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/another-crabs-treasure-kostenlos-epic-games/1663727",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/12/another-crabs-treasure-pc-spiel-600x600.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-30T20:00:51+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-0fa85e8d43d278ee0e",
-      "title": "MediaMarkt & Saturn: MwSt. geschenkt ab 01.01. – 15,97% Rabatt auf Technik",
+      "title": "*ANKÜNDIGUNG* MediaMarkt & Saturn: MwSt. geschenkt ab 01.01. – 15,97% Rabatt auf Technik",
       "kind": "Coupons",
       "reward": "97 %",
       "url": "https://www.monsterdealz.de/shopping/mediamarkt-saturn-mwst-geschenkt-oktober-2026/1593509",
