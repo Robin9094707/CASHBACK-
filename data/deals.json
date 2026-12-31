@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T17:52:21.377343+00:00",
-  "lastSuccessAt": "2026-12-31T17:52:21.377343+00:00",
+  "generatedAt": "2026-12-31T23:32:28.010444+00:00",
+  "lastSuccessAt": "2026-12-31T23:32:28.010444+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 17,
-      "updatedAt": "2026-12-31T17:52:21.377343+00:00"
+      "updatedAt": "2026-12-31T23:32:28.010444+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
-      "count": 11,
-      "updatedAt": "2026-12-31T17:52:21.377343+00:00"
+      "count": 12,
+      "updatedAt": "2026-12-31T23:32:28.010444+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-12-31T17:52:21.377343+00:00"
+      "updatedAt": "2026-12-31T23:32:28.010444+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 1,
-      "updatedAt": "2026-12-31T17:52:21.377343+00:00"
+      "count": 4,
+      "updatedAt": "2026-12-31T23:32:28.010444+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-31T17:52:21.377343+00:00"
+      "updatedAt": "2026-12-31T23:32:28.010444+00:00"
     }
   ],
   "deals": [
@@ -733,6 +733,28 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
+      "id": "public-c2f6e147833bed40b9",
+      "title": "smol gratis testen: nachhaltige Waschmittel & Geschirrspültabs - nur 1€ Versand! 😊",
+      "kind": "Gratis testen",
+      "reward": "100 %",
+      "url": "https://www.dealdoktor.de/smol-gratis-testen/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/smol-gratis-testen/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2025/08/Smol_gratis_testen_thumb-300x300.png",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-29T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Haushalt",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-83766c441e0106ed7c",
       "title": "Decathlon: Bis zu 50% Rabatt im Wintersale – z.B. ASICS Kinder Tennisschuhe für 24,98€ (statt 40€)",
       "kind": "Coupons",
@@ -777,22 +799,101 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-d5bfb0b0bff61f5559",
-      "title": "🔥 PAYDAY 3 Koop-Shooter für PC kostenlos im Epic Games Store",
+      "id": "public-0fa85e8d43d278ee0e",
+      "title": "*ANKÜNDIGUNG* MediaMarkt & Saturn: MwSt. geschenkt ab 01.01. – 15,97% Rabatt auf Technik",
+      "kind": "Coupons",
+      "reward": "97 %",
+      "url": "https://www.monsterdealz.de/shopping/mediamarkt-saturn-mwst-geschenkt-oktober-2026/1593509",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/shopping/mediamarkt-saturn-mwst-geschenkt-oktober-2026/1593509",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/12/mediamarkt-saturn-mwst-geschenkt-januar-2027-600x400.jpg",
+      "stores": [],
+      "facts": [
+        "💡 Besonderheit: Abzug nur für registrierte myMediaMarkt-/mySaturn-Kunden , höchstens 2 Stück pro Artikel",
+        "1️⃣ Kostenlos bei myMediaMarkt oder mySaturn registrieren und den Login testen."
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-31T21:27:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-c5a5461b562da40436",
+      "title": "🔥 70€ Bonus für die kostenlose Florin+ Mastercard",
       "kind": "Gratisartikel",
       "reward": "Gratisartikel",
-      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/payday-3-kostenlos-epic-games-store/1664530",
+      "url": "https://www.monsterdealz.de/finanzen-sparen/bonusdeals/florin-mastercard-bonus/1610646",
       "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/payday-3-kostenlos-epic-games-store/1664530",
+      "sourceUrl": "https://www.monsterdealz.de/finanzen-sparen/bonusdeals/florin-mastercard-bonus/1610646",
       "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/12/payday-3-epic-games-store-pc-600x600.jpg",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/11/Florin_Bonus-Deal_2-600x240.jpg",
+      "stores": [
+        "Rossmann",
+        "Netto",
+        "Amazon"
+      ],
+      "facts": [
+        "Für den 50€ BestChoice-Gutschein von Florin+: Nur für Neukunden , ab 18 Jahren und mit Wohnsitz in Deutschland . Die Karteneröffnung muss im Aktionszeitraum 01.10.2026 bis 31.12.2026 liegen. Karte nach Erhalt aktivieren . Innerhalb von 28 Tagen nach Aktivierung mindestens 150€ Umsatz machen (nicht b",
+        "Die Karteneröffnung muss im Aktionszeitraum 01.10.2026 bis 31.12.2026 liegen."
+      ],
+      "purchasePeriod": "Aktionszeitraum 01.10.2026 bis 31.12.2026",
+      "purchaseEnd": "2026-12-31",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-31T20:46:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-49fee8763d7c8ddae6",
+      "title": "waipu.tv Start Jahrespaket mit Stick + 1 Jahr TVdirekt gratis für 4,99€/Monat",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.monsterdealz.de/medien-streaming/waipu-tv-tvdirekt-start-jahrespaket/1608369",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/medien-streaming/waipu-tv-tvdirekt-start-jahrespaket/1608369",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/10/waipu-tv-start-tvdirekt-banner-600x300.jpg",
       "stores": [],
       "facts": [],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
       "amountCents": 0,
-      "published": "2026-12-31T16:05:46+00:00",
+      "published": "2026-12-31T18:25:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-81b47592dd3cce184d",
+      "title": "Envivas Auslandskrankenversicherung für TK-Mitglieder 3 Jahre kostenlos",
+      "kind": "Gratisartikel",
+      "reward": "Gratisartikel",
+      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/auslandskrankenversicherung-tk-kostenlos/1660743",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/kostenloses/auslandskrankenversicherung-tk-kostenlos/1660743",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/12/envivas-auslandskrankenversicherung-tk-gratis-600x400.jpg",
+      "stores": [],
+      "facts": [
+        "Achtet darauf, dass ihr die Teilnahme am TK-Tarif Traveller mit ReiseExtra erklärt. Der ähnliche Envivas-Tarif TravelXN kostet ab 19,40€ im Jahr.",
+        "Lest vor dem Absenden die Teilnahmebedingungen und hebt die Bestätigung auf."
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2026-12-31T18:22:01+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
