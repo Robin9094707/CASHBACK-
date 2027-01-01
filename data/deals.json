@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:39:20.553654+00:00",
-  "lastSuccessAt": "2027-01-01T16:39:20.553654+00:00",
+  "generatedAt": "2027-01-01T23:33:42.801404+00:00",
+  "lastSuccessAt": "2027-01-01T23:33:42.801404+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 8,
-      "updatedAt": "2027-01-01T16:39:20.553654+00:00"
+      "updatedAt": "2027-01-01T23:33:42.801404+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
-      "count": 12,
-      "updatedAt": "2027-01-01T16:39:20.553654+00:00"
+      "count": 13,
+      "updatedAt": "2027-01-01T23:33:42.801404+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2027-01-01T16:39:20.553654+00:00"
+      "count": 1,
+      "updatedAt": "2027-01-01T23:33:42.801404+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 3,
-      "updatedAt": "2027-01-01T16:39:20.553654+00:00"
+      "count": 2,
+      "updatedAt": "2027-01-01T23:33:42.801404+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2027-01-01T16:39:20.553654+00:00"
+      "count": 1,
+      "updatedAt": "2027-01-01T23:33:42.801404+00:00"
     }
   ],
   "deals": [
@@ -252,6 +252,53 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
+      "id": "public-6022a47c4efecfaf24",
+      "title": "Dr. Oetker High Fibre Drink gratis testen – 100% Cashback ab dem 01.01.2027! 🥤",
+      "kind": "Gratis testen",
+      "reward": "100 %",
+      "url": "https://www.dealdoktor.de/user-deals/gzg-ab-01-01-2027-dr-oetker-high-fibre-drink-gratis-testen-100-cashback/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/gzg-ab-01-01-2027-dr-oetker-high-fibre-drink-gratis-testen-100-cashback/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Gross_Dr._Oetker_High_Fibre_Drink_gratis_testen-300x300.jpeg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "Kaufzeitraum läuft vom 01.01.2027 bis 14.03.2027",
+      "purchaseEnd": "2027-03-14",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2027-01-01T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen",
+      "otherSources": [
+        "Kostenlos.de"
+      ]
+    },
+    {
+      "id": "public-0bfdb5e7c0ceb43bab",
+      "title": "Green Mountain gratis testen! 😊",
+      "kind": "Gratis testen",
+      "reward": "100 %",
+      "url": "https://www.dealdoktor.de/user-deals/vorankuendigung-green-mountain-gratis-probieren-ab-01-10/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/vorankuendigung-green-mountain-gratis-probieren-ab-01-10/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/09/greenmountain-300x300.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2027-01-01T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-10557f3fc7a93f278e",
       "title": "Schwartau Fruchtaufstrich gratis testen – 100% Geld zurück! 🍓",
       "kind": "Gratis testen",
@@ -271,10 +318,7 @@
       "verified": false,
       "cities": [],
       "category": "Lebensmittel",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen",
-      "otherSources": [
-        "Kostenlos.de"
-      ]
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
       "id": "public-deb65a9c3a10e30cd8",
@@ -499,28 +543,6 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-c262023923582b9639",
-      "title": "Kindersachbuch „Louise, Tom und der Tierwohl-Check“ gratis bestellen – ohne VSK! 📚",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.dealdoktor.de/user-deals/kindersachbuch-gratis-bestellen-beim-mleuv/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/kindersachbuch-gratis-bestellen-beim-mleuv/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Gross_Louise_Tom_und_der_Tierwohl-Check-300x300.jpeg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-31T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Lebensmittel",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
       "id": "public-f87124b7ff37f0ffbb",
       "title": "Vodafone GigaZuhause Deals bei MediaMarkt – inkl. Router, 300€ Cashback oder GTA 6 + 120€ PSN-Guthaben ab 1€ (und viele weitere Prämien!)",
       "kind": "Cashback",
@@ -550,141 +572,56 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-6dd2529d4b87ceda5b",
-      "title": "MediaMarkt Erdgas Aktiv (E.ON) im Check: Günstiger als der aktuelle Bestpreis mit 200€ Cashback ✅ bis zu 97,71€ unter Vergleichsportal-Bestpreis",
+      "id": "public-d5931a00195bc0ad02",
+      "title": "*SUPER* 💥📺 Magenta TV Gutscheincode: Streaming-Bundles ab effektiv 7,21€/Monat + bis zu 50€ Cashback – Netflix, Disney & mehr zum Bestpreis 🍿🔥",
       "kind": "Cashback",
       "reward": "Cashback",
-      "url": "https://www.dealdoktor.de/mediamarkt-erdgas-aktiv/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/mediamarkt-erdgas-aktiv/",
+      "url": "https://www.monsterdealz.de/medien-streaming/magentatv/1380470",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/medien-streaming/magentatv/1380470",
       "conditionsUrl": "",
-      "image": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2026/12/magenta-tv-gutscheincode-50-euro-cashback-600x400.jpg",
       "stores": [],
       "facts": [
-        "MediaMarkt Tarifwelt Erdgas Aktiv ab 624,91€ / Jahr Preisvergleich (5.000 kWh, Frankfurt): 720,38€, Ersparnis: 95,47€ Preisvergleich (5.000 kWh, München): 730,50€, Ersparnis: 97,71€ 200€ Cashback für Neukunden – komplett verbrauchsunabhängig 12 Monate Preisgarantie & 12 Monate Mindestvertragslaufzei",
-        "200€ Cashback für Neukunden – komplett verbrauchsunabhängig",
-        "Wer erhält die 200€ Cashback? Das verbrauchsunabhängige Cashback in Höhe von 200€ gilt für Neukunden des Tarifs MediaMarkt Tarifwelt Erdgas Aktiv.",
-        "Das verbrauchsunabhängige Cashback in Höhe von 200€ gilt für Neukunden des Tarifs MediaMarkt Tarifwelt Erdgas Aktiv.",
-        "Für welche Haushalte lohnt sich der Tarif besonders? Vor allem für Haushalte mit kleinem bis mittlerem Gasverbrauch zwischen 5.000 und 12.000 kWh (z. B. Singles, Paare und Familien in der Wohnung), da das feste Cashback dort prozentual am stärksten ins Gewicht fällt.",
-        "Vor allem für Haushalte mit kleinem bis mittlerem Gasverbrauch zwischen 5.000 und 12.000 kWh (z. B. Singles, Paare und Familien in der Wohnung), da das feste Cashback dort prozentual am stärksten ins Gewicht fällt."
+        "💶 Cashback: 25€ bis 50€ über LogiTel – am meisten gibt es auf den MegaStream mit HBO Max (50€) und den SmartStream (45€)",
+        "📺 MagentaTV MegaStream – effektiv 21,25€/Monat (30€ Cashback)",
+        "📺 MagentaTV MegaStream mit HBO Max – effektiv 26,41€/Monat (50€ Cashback)",
+        "🎁 Bonus: 25€ bis 50€ Cashback – erste Telekom-Rechnung bei Logitel einreichen",
+        "3️⃣ Den Cashback nach den Vorgaben von LogiTel beantragen – je nach Paket gibt es 25€ bis 50€ zurück aufs Konto.",
+        "❓ Gibt es aktuell einen Magenta TV Gutscheincode? Einen klassischen Code zum Einlösen bietet die Telekom nur selten an. Günstiger fahrt ihr mit den laufenden Aktions-Bundles ab effektiv 7,21€/Monat plus Cashback."
+      ],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 5000,
+      "published": "2027-01-01T21:25:36+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-3d1d84f9eeb6adabaf",
+      "title": "MediaMarkt Erdgas Aktiv: E.ON-Gastarif mit 200€ Cashback für Neukunden",
+      "kind": "Cashback",
+      "reward": "Cashback",
+      "url": "https://www.monsterdealz.de/finanzen-sparen/cashback/mediamarkt-erdgas-aktiv-eon-gastarif-cashback/1665712",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/finanzen-sparen/cashback/mediamarkt-erdgas-aktiv-eon-gastarif-cashback/1665712",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2027/01/mediamarkt-erdgas-aktiv-eon-cashback-600x400.jpg",
+      "stores": [],
+      "facts": [
+        "💶 Preis: je nach Postleitzahl und Verbrauch, z. B. 632,79€ im ersten Jahr inkl. Cashback (München, 5.000 kWh)",
+        "💡 Besonderheit: 200€ Cashback für Neukunden, unabhängig vom Verbrauch",
+        "2️⃣ Erdgas Aktiv auswählen, bei der Prämie das Cashback anklicken und online bestellen.",
+        "💸 Wird das Cashback mit dem Abschlag verrechnet? Nein, es wird auf euer Konto überwiesen. Die monatlichen Abschläge zahlt ihr zunächst in voller Höhe."
       ],
       "purchasePeriod": "",
       "purchaseEnd": "",
       "deadline": "",
       "amountCents": 20000,
-      "published": "2027-01-01T13:15:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-d52ce1ed4ba259ee58",
-      "title": "Sigma 18-50mm F2.8 DC DN Contemporary Objektiv (Sony E) für 394,95€ + 80€ Cashback",
-      "kind": "Cashback",
-      "reward": "Cashback",
-      "url": "https://www.monsterdealz.de/elektronik-computer/digitalkamera/sigma-18-50mm-f28-dc-dn-contemporary-sony-e-objektiv/1665299",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/elektronik-computer/digitalkamera/sigma-18-50mm-f28-dc-dn-contemporary-sony-e-objektiv/1665299",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2027/01/sigma-18-50mm-sony-e-600x600.jpg",
-      "stores": [],
-      "facts": [
-        "💡 Besonderheit: MwSt.-Abzug im Warenkorb für myMediaMarkt-Mitglieder, dazu 80€ Cashback von Sigma (rechnerisch 314,95€)",
-        "1. Anmelden: Loggt euch bei MediaMarkt mit eurem myMediaMarkt-Konto ein oder registriert euch kostenlos.",
-        "3. Unterlagen aufheben: Für das Cashback braucht ihr Rechnung, Garantiekarte und ein Foto der Seriennummer.",
-        "4. Cashback beantragen: Das geht online auf der Aktionsseite von Sigma , frühestens 30 Tage nach dem Kauf und spätestens am 28. Februar 2027.",
-        "🏬 Gilt das Sigma-Cashback auch bei MediaMarkt? Ja. Sigma führt in der Liste der teilnehmenden Händler alle Filialen von MediaMarkt und Saturn im Bundesgebiet sowie den Onlinekauf auf.",
-        "📷 Für welche Anschlüsse gibt es die 80€ zurück? Laut Teilnahmebedingungen für Sony E-Mount, Fujifilm X-Mount und Canon RF. Die Ausführung für L-Mount ist nicht dabei. Dieses Angebot ist die Variante für Sony E-Mount."
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 8000,
-      "published": "2027-01-01T16:34:03+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-a6baf22a1114a2f26c",
-      "title": "Sony Bravia 8 II 65 Zoll QD-OLED-TV (K65XR8) für 1.999,17€ (250€ Cashback möglich)",
-      "kind": "Cashback",
-      "reward": "Cashback",
-      "url": "https://www.monsterdealz.de/elektronik-computer/tv-fernsehen/sony-bravia-8-ii-65-zoll-qd-oled-tv-mediamarkt/1665256",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/elektronik-computer/tv-fernsehen/sony-bravia-8-ii-65-zoll-qd-oled-tv-mediamarkt/1665256",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2027/01/sony-bravia-8-ii-600x600.jpg",
-      "stores": [],
-      "facts": [
-        "💡 Besonderheit: Rabatt im Warenkorb nur mit myMediaMarkt-Konto, 250€ Cashback von Sony nach Registrierung möglich",
-        "5️⃣ Registriert den Kauf frühestens vier Wochen später auf der Aktionsseite von Sony .",
-        "💸 Wird das Cashback direkt abgezogen? Nein. An der Kasse zahlt ihr den vollen Aktionspreis, das Cashback zahlt Sony erst nach der Registrierung aus.",
-        "👤 Wie oft gibt es das Cashback? Pro Person ist nur ein Fernseher oder eine Kombination aus Fernseher und Soundbar erstattungsfähig."
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 25000,
-      "published": "2027-01-01T15:46:12+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-c1f1fa6f5b63d27669",
-      "title": "⏰ Sony Bravia 7 II 65 Zoll True RGB Fernseher (K65XR75M2) für 1.536,98€ (200€ Cashback möglich)",
-      "kind": "Cashback",
-      "reward": "Cashback",
-      "url": "https://www.monsterdealz.de/elektronik-computer/tv-fernsehen/sony-bravia-7-ii-65-zoll-true-rgb-fernseher/1665238",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/elektronik-computer/tv-fernsehen/sony-bravia-7-ii-65-zoll-true-rgb-fernseher/1665238",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2027/01/sony-bravia-7-ii-65-k65xr75m2-600x600.jpg",
-      "stores": [],
-      "facts": [
-        "💡 Besonderheit: MwSt.-Abzug nur mit Kundenkonto, dazu 200€ Cashback von Sony nach Registrierung",
-        "Cashback beantragen: Registriert den Kauf mit einem My-Sony-Konto unter sony.de/cashback/TVWinter2026 . Das geht frühestens vier Wochen nach dem Kauf und spätestens am 07.03.2027.",
-        "💸 Wird das Cashback sofort abgezogen? Nein. Ihr zahlt zuerst den Preis bei MediaMarkt, Sony überweist die 200€ nach erfolgreicher Registrierung auf euer Bankkonto.",
-        "🔊 Gibt es mehr Cashback mit einer Soundbar? Ja, mit einer teilnehmenden Sony-Soundbar auf derselben Rechnung verdoppelt sich der Betrag auf 400€."
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 20000,
-      "published": "2027-01-01T15:39:59+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-52f063e959a5811125",
-      "title": "Dr. Oetker High Fibre Drink gratis testen ab 01.01.",
-      "kind": "Gratis testen",
-      "reward": "100 %",
-      "url": "https://www.kostenlos.de/dr-oetker-high-fibre-cashback",
-      "source": "Kostenlos.de",
-      "sourceUrl": "https://www.kostenlos.de/dr-oetker-high-fibre-cashback",
-      "conditionsUrl": "",
-      "image": "https://www.kostenlos.de/app/uploads/2026/12/Dr._Oetker_High_Fibre_gratis_testen-750x300.jpg",
-      "stores": [],
-      "facts": [
-        "Kaufzeitraum: 01.01. bis 14.03.2027 Bon-Upload bis 28.03.2027, 23:59 Uhr",
-        "Kontingent: 3.000 pro Woche Gesamtkontingent: 36.000 Erstattungen",
-        "Gesamtkontingent: 36.000 Erstattungen",
-        "Zu den Teilnahmebedingungen",
-        "Fragen zur Aktion an info@oetker-cashback.de",
-        "Aktionsseite oetker-cashback.de aufrufen"
-      ],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "2027-03-28",
-      "amountCents": 0,
-      "published": "2026-12-28T15:32:07+00:00",
+      "published": "2027-01-01T21:08:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
