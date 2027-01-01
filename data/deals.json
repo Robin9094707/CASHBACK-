@@ -1,43 +1,43 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T23:32:28.010444+00:00",
-  "lastSuccessAt": "2026-12-31T23:32:28.010444+00:00",
+  "generatedAt": "2027-01-01T06:47:51.198941+00:00",
+  "lastSuccessAt": "2027-01-01T06:47:51.198941+00:00",
   "status": "ok",
   "sources": [
     {
       "name": "SPARWELT",
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
-      "count": 17,
-      "updatedAt": "2026-12-31T23:32:28.010444+00:00"
+      "count": 8,
+      "updatedAt": "2027-01-01T06:47:51.198941+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
-      "count": 12,
-      "updatedAt": "2026-12-31T23:32:28.010444+00:00"
+      "count": 11,
+      "updatedAt": "2027-01-01T06:47:51.198941+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 2,
-      "updatedAt": "2026-12-31T23:32:28.010444+00:00"
+      "updatedAt": "2027-01-01T06:47:51.198941+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
       "count": 4,
-      "updatedAt": "2026-12-31T23:32:28.010444+00:00"
+      "updatedAt": "2027-01-01T06:47:51.198941+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 0,
-      "updatedAt": "2026-12-31T23:32:28.010444+00:00"
+      "updatedAt": "2027-01-01T06:47:51.198941+00:00"
     }
   ],
   "deals": [
@@ -94,58 +94,6 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
-      "id": "sparwelt-6367",
-      "title": "Zewa Wisch&Weg Smart: Gratis testen",
-      "kind": "Gratis testen",
-      "source": "SPARWELT",
-      "sourceUrl": "https://www.sparwelt.de/gratis/cashback",
-      "url": "https://www.zewa.net/de/gewinnspiele/zewa-ww-smart-cashback-2026/",
-      "conditionsUrl": "https://www.zewa.net/de/gewinnspiele/zewa-ww-smart-cashback-2026/teilnahmebedingungen/",
-      "image": "uploads/Gratis_generisch/Geld_zurueck_2bf5e3f4d3.jpg",
-      "stores": [],
-      "facts": [
-        "Aktionszeitraum/Kaufzeitraum: 01.10.2026 bis 31.12.2026",
-        "Aktionsprodukt: Zewa Wisch&Weg Smart 2 Rollen à 90 Blatt, EAN 7322542604489.",
-        "Limit: Für die Aktion stehen insgesamt 40.000 Kaufpreiserstattungen zur Verfügung. Für jede Aktionswoche gilt ein festgelegtes Teilnahmekontingent."
-      ],
-      "purchasePeriod": "Aktionszeitraum/Kaufzeitraum: 01.10.2026 bis 31.12.2026",
-      "purchaseEnd": "2026-12-31",
-      "deadline": "",
-      "reward": "100 %",
-      "amountCents": 0,
-      "published": "2026-10-02T09:37:13.520Z",
-      "verified": false,
-      "cities": [],
-      "category": "Haushalt",
-      "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
-    },
-    {
-      "id": "sparwelt-6311",
-      "title": "Gratis testen: Oral-B Pro 3D White Clinical Intensive Whitening",
-      "kind": "Gratis testen",
-      "source": "SPARWELT",
-      "sourceUrl": "https://www.sparwelt.de/gratis/cashback",
-      "url": "https://oralb-testen.de/",
-      "conditionsUrl": "https://jolt-assets.s3.eu-central-1.amazonaws.com/template/oralb-testen-de/terms.pdf?v=9187",
-      "image": "uploads/Gratis_generisch/Geld_zurueck_2bf5e3f4d3.jpg",
-      "stores": [],
-      "facts": [
-        "Aktionszeitraum/Kaufzeitraum: 25.09.2026 bis 31.12.2026",
-        "Aktionsprodukt: Oral-B Pro 3D White Clinical Intensive Whitening Kühle Minze mit Aktionssticker, EAN-Nummer 8006530040983.",
-        "Wichtig: Barcode und/oder Aktionssticker dürfen nicht von der Produktverpackung ausgeschnitten werden. Es muss sichtbar sein, dass sie zu einer Verpackung gehören."
-      ],
-      "purchasePeriod": "Aktionszeitraum/Kaufzeitraum: 25.09.2026 bis 31.12.2026",
-      "purchaseEnd": "2026-12-31",
-      "deadline": "",
-      "reward": "100 %",
-      "amountCents": 0,
-      "published": "2026-09-28T05:41:19.899Z",
-      "verified": false,
-      "cities": [],
-      "category": "Drogerie",
-      "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
-    },
-    {
       "id": "sparwelt-5185",
       "title": "Rockstar Mocktail - gratis testen",
       "kind": "Gratis testen",
@@ -169,33 +117,6 @@
       "verified": false,
       "cities": [],
       "category": "Lebensmittel",
-      "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
-    },
-    {
-      "id": "sparwelt-6149",
-      "title": "TREK Protein Oat Bars kaufen & Geld zurück erhalten!",
-      "kind": "Cashback",
-      "source": "SPARWELT",
-      "sourceUrl": "https://www.sparwelt.de/gratis/cashback",
-      "url": "https://www.trekbars.com/de/geldzurueck",
-      "conditionsUrl": "https://www.trekbars.com/de/geldzurueck",
-      "image": "uploads/Gratis_generisch/Geld_zurueck_2bf5e3f4d3.jpg",
-      "stores": [],
-      "facts": [
-        "Aktionszeitraum/Kaufzeitraum: 01.09.2026 bis 31.12.2026",
-        "Teilnahmeschluss: 31.12.2026",
-        "Aktionsprodukt: TREK Protein Oat Bars 150 g (Biscoff und Cocoa Oat)",
-        "Limit: Die Aktion ist auf insgesamt 5.000 Einlösungen begrenzt. Sobald das Limit erreicht ist, kann die Aktion vorzeitig beendet werden. Die Teilnahme ist ab 18 Jahren möglich."
-      ],
-      "purchasePeriod": "Aktionszeitraum/Kaufzeitraum: 01.09.2026 bis 31.12.2026",
-      "purchaseEnd": "2026-12-31",
-      "deadline": "2026-12-31",
-      "reward": "Cashback",
-      "amountCents": 0,
-      "published": "2026-09-11T08:33:00.002Z",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
@@ -279,32 +200,6 @@
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
-      "id": "sparwelt-6400",
-      "title": "7€ Cashback auf ausgewählte Tierfutter-Marken",
-      "kind": "Cashback",
-      "source": "SPARWELT",
-      "sourceUrl": "https://www.sparwelt.de/gratis/cashback",
-      "url": "https://pfoten-ho-ho-hoch.de/de",
-      "conditionsUrl": "",
-      "image": "uploads/Gratis_generisch/Cashback_Rabatt_cd38c34a76.jpg",
-      "stores": [],
-      "facts": [
-        "Aktionszeitraum/Kaufzeitraum: 05.10.2026 bis 31.12.2026",
-        "Aktionsprodukte: Alle Produkte der Marken DREAMIES™, PERFECT FIT™, SHEBA®, WHISKAS®, CESAR®, CATSAN™, PEDIGREE® und/oder die Snacks der Marken WHISKAS®, PEDIGREE® und DREAMIES™.",
-        "Limit: 750 Teilnahmen pro Woche (für Personen mit Wohnsitz in Deutschland)."
-      ],
-      "purchasePeriod": "Aktionszeitraum/Kaufzeitraum: 05.10.2026 bis 31.12.2026",
-      "purchaseEnd": "2026-12-31",
-      "deadline": "",
-      "reward": "Cashback",
-      "amountCents": 0,
-      "published": "2026-10-06T07:37:52.516Z",
-      "verified": false,
-      "cities": [],
-      "category": "Tierbedarf",
-      "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
-    },
-    {
       "id": "sparwelt-6399",
       "title": "Gillette Labs - 20% Geld zurück",
       "kind": "Cashback",
@@ -327,138 +222,6 @@
       "verified": false,
       "cities": [],
       "category": "Drogerie",
-      "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
-    },
-    {
-      "id": "sparwelt-6382",
-      "title": "kinder Paradiso - 1€ Cashback",
-      "kind": "Cashback",
-      "source": "SPARWELT",
-      "sourceUrl": "https://www.sparwelt.de/gratis/cashback",
-      "url": "https://www.kinder.com/de/de/xp/paradiso-cashback/",
-      "conditionsUrl": "https://www.kinder.com/de/de/xp/paradiso-cashback/teilnahmebedingungen",
-      "image": "uploads/Gratis_generisch/Cashback_Rabatt_cd38c34a76.jpg",
-      "stores": [],
-      "facts": [
-        "Aktionszeitraum/Kaufzeitraum: 05.10.2026 bis 31.12.2026",
-        "Aktionsprodukt: kinder Paradiso 4er Aktionspackung „Probierpreis 1€ zurück“.",
-        "Limit: Die Aktion ist limitiert auf maximal 40.000 Teilnahmen."
-      ],
-      "purchasePeriod": "Aktionszeitraum/Kaufzeitraum: 05.10.2026 bis 31.12.2026",
-      "purchaseEnd": "2026-12-31",
-      "deadline": "",
-      "reward": "Cashback",
-      "amountCents": 0,
-      "published": "2026-10-05T07:46:45.541Z",
-      "verified": false,
-      "cities": [],
-      "category": "Lebensmittel",
-      "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
-    },
-    {
-      "id": "sparwelt-6276",
-      "title": "Tony's Chocolonely – 1€ zurück Aktion",
-      "kind": "Cashback",
-      "source": "SPARWELT",
-      "sourceUrl": "https://www.sparwelt.de/gratis/cashback",
-      "url": "https://tonys-aktion.de/",
-      "conditionsUrl": "https://tonys-aktion.de/tnb",
-      "image": "uploads/Gratis_generisch/Cashback_Rabatt_cd38c34a76.jpg",
-      "stores": [],
-      "facts": [
-        "Aktionszeitraum/Kaufzeitraum: 01.09.2026 - 31.12.2026",
-        "Aktionsprodukte: Tony's Tafeln aller Sorten und Größen",
-        "Limit: Die Aktion ist auf 4000 Teilnahmen pro Woche begrenzt."
-      ],
-      "purchasePeriod": "Aktionszeitraum/Kaufzeitraum: 01.09.2026 - 31.12.2026",
-      "purchaseEnd": "2026-12-31",
-      "deadline": "",
-      "reward": "Cashback",
-      "amountCents": 0,
-      "published": "2026-09-23T11:49:33.308Z",
-      "verified": false,
-      "cities": [],
-      "category": "Lebensmittel",
-      "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
-    },
-    {
-      "id": "sparwelt-5142",
-      "title": "JACOBS Ganze Bohne - 3€ Cashback",
-      "kind": "Cashback",
-      "source": "SPARWELT",
-      "sourceUrl": "https://www.sparwelt.de/gratis/cashback",
-      "url": "https://www.jacobskaffee.de/aktionen/versuni/",
-      "conditionsUrl": "https://www.jacobskaffee.de/aktionen/versuni/teilnahmebedingungen/",
-      "image": "uploads/Gratis_generisch/Cashback_Rabatt_cd38c34a76.jpg",
-      "stores": [],
-      "facts": [
-        "Aktionszeitraum: Ab sofort bis zum 31.12.2026",
-        "Teilnahmeschluss: jeweils 30 Tage nach Kauf und spätestens am 31.12.2026",
-        "Aktionsprodukte: Alle 1000g JACOBS ganze Bohne Produkte"
-      ],
-      "purchasePeriod": "Aktionszeitraum: Ab sofort bis zum 31.12.2026",
-      "purchaseEnd": "2026-12-31",
-      "deadline": "2026-12-31",
-      "reward": "Cashback",
-      "amountCents": 0,
-      "published": "2026-06-02T09:44:59.250Z",
-      "verified": false,
-      "cities": [],
-      "category": "Lebensmittel",
-      "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
-    },
-    {
-      "id": "sparwelt-5874",
-      "title": "Hengstenberg Kimchi - 50% Cashback",
-      "kind": "Cashback",
-      "source": "SPARWELT",
-      "sourceUrl": "https://www.sparwelt.de/gratis/cashback",
-      "url": "https://kimchi.hengstenberg.de/",
-      "conditionsUrl": "https://kimchi.hengstenberg.de/tnb",
-      "image": "uploads/Gratis_generisch/Cashback_Rabatt_cd38c34a76.jpg",
-      "stores": [],
-      "facts": [
-        "Aktionszeitraum: 01.08.2026 - 31.12.2026",
-        "Teilnahmeschluss: 31.12.2026",
-        "Limit: Die Aktion ist monatlich auf 2.000 Teilnahmen und 10.000 Teilnahmen insgesamt begrenzt.",
-        "Aktionsprodukte: Hengstenberg Kimchi pikant, Hengstenberg Kimchi scharf"
-      ],
-      "purchasePeriod": "Aktionszeitraum: 01.08.2026 - 31.12.2026",
-      "purchaseEnd": "2026-12-31",
-      "deadline": "2026-12-31",
-      "reward": "Cashback",
-      "amountCents": 0,
-      "published": "2026-08-14T12:48:14.423Z",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
-    },
-    {
-      "id": "sparwelt-5875",
-      "title": "Hoffmanns Waschprodukte: Probierangebot mit 50% Cashback",
-      "kind": "Cashback",
-      "source": "SPARWELT",
-      "sourceUrl": "https://www.sparwelt.de/gratis/cashback",
-      "url": "https://hoffmanns-probierangebot.de/",
-      "conditionsUrl": "https://jolt-assets.s3.eu-central-1.amazonaws.com/template/hoffmanns-probierangebot/terms.pdf?v=909",
-      "image": "uploads/Gratis_generisch/Cashback_Rabatt_cd38c34a76.jpg",
-      "stores": [],
-      "facts": [
-        "Aktionszeitraum: 01.08.2026 - 31.12.2026",
-        "Teilnahmeschluss: 31.12.2026",
-        "Aktionsprodukte: Hoffmanns Wäsche Stärke 500m, Hoffmanns Wäsche Steife, Hoffmanns Vorhang- und Gardinen Weißspüler, Hoffmanns Gardinenwaschmittel 660g",
-        "Limit: Täglich maximal 100 Teilnahmen in den ersten beiden Aktionsmonaten und maximal 50 Teilnahmen täglich in den darauffolgenden Aktionsmonaten."
-      ],
-      "purchasePeriod": "Aktionszeitraum: 01.08.2026 - 31.12.2026",
-      "purchaseEnd": "2026-12-31",
-      "deadline": "2026-12-31",
-      "reward": "Cashback",
-      "amountCents": 0,
-      "published": "2026-08-14T13:03:40.255Z",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
     },
     {
@@ -487,6 +250,28 @@
       "cities": [],
       "category": "Lebensmittel",
       "evidence": "Metadaten aus öffentlicher Cashback-Übersicht"
+    },
+    {
+      "id": "public-d50c229f829e1a6edc",
+      "title": "Pepsi, Lipton, 7UP, Schwip Schwap und Rockstar Zero gratis testen – bis zu 2,19 € Cashback! 🥤",
+      "kind": "Gratis testen",
+      "reward": "100 %",
+      "url": "https://www.dealdoktor.de/user-deals/switch-2-zero-cashback-pepsi-lipton-7up-co-gratis-testen/",
+      "source": "DealDoktor",
+      "sourceUrl": "https://www.dealdoktor.de/user-deals/switch-2-zero-cashback-pepsi-lipton-7up-co-gratis-testen/",
+      "conditionsUrl": "",
+      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Gross_Switch_2_Zero_Cashback-300x300.jpeg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 219,
+      "published": "2027-01-01T00:00:00+02:00",
+      "verified": false,
+      "cities": [],
+      "category": "Lebensmittel",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
       "id": "public-6d124749c26b259320",
@@ -711,50 +496,6 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
-      "id": "public-d50c229f829e1a6edc",
-      "title": "Pepsi, Lipton, 7UP, Schwip Schwap und Rockstar Zero gratis testen – bis zu 2,19 € Cashback! 🥤",
-      "kind": "Gratis testen",
-      "reward": "100 %",
-      "url": "https://www.dealdoktor.de/user-deals/switch-2-zero-cashback-pepsi-lipton-7up-co-gratis-testen/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/user-deals/switch-2-zero-cashback-pepsi-lipton-7up-co-gratis-testen/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2026/12/Gross_Switch_2_Zero_Cashback-300x300.jpeg",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 219,
-      "published": "2026-12-30T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Lebensmittel",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-c2f6e147833bed40b9",
-      "title": "smol gratis testen: nachhaltige Waschmittel & Geschirrspültabs - nur 1€ Versand! 😊",
-      "kind": "Gratis testen",
-      "reward": "100 %",
-      "url": "https://www.dealdoktor.de/smol-gratis-testen/",
-      "source": "DealDoktor",
-      "sourceUrl": "https://www.dealdoktor.de/smol-gratis-testen/",
-      "conditionsUrl": "",
-      "image": "https://www.dealdoktor.de/app/uploads/2025/08/Smol_gratis_testen_thumb-300x300.png",
-      "stores": [],
-      "facts": [],
-      "purchasePeriod": "",
-      "purchaseEnd": "",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-29T00:00:00+02:00",
-      "verified": false,
-      "cities": [],
-      "category": "Haushalt",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
       "id": "public-83766c441e0106ed7c",
       "title": "Decathlon: Bis zu 50% Rabatt im Wintersale – z.B. ASICS Kinder Tennisschuhe für 24,98€ (statt 40€)",
       "kind": "Coupons",
@@ -799,6 +540,28 @@
       "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
     },
     {
+      "id": "public-aea367164a44017fb7",
+      "title": "AGILA Tierversicherung für Hund und Katze: alle Tarife + 15€ Wunschgutschein",
+      "kind": "Coupons",
+      "reward": "Coupons",
+      "url": "https://www.monsterdealz.de/finanzen-sparen/versicherungen/agila-tierversicherung-hund-katze/1664824",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/finanzen-sparen/versicherungen/agila-tierversicherung-hund-katze/1664824",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2027/01/agila-tierversicherung-hund-katze-600x400.jpg",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2027-01-01T06:21:05+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Tierbedarf",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
       "id": "public-0fa85e8d43d278ee0e",
       "title": "*ANKÜNDIGUNG* MediaMarkt & Saturn: MwSt. geschenkt ab 01.01. – 15,97% Rabatt auf Technik",
       "kind": "Coupons",
@@ -818,35 +581,6 @@
       "deadline": "",
       "amountCents": 0,
       "published": "2026-12-31T21:27:00+00:00",
-      "verified": false,
-      "cities": [],
-      "category": "Weitere",
-      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
-    },
-    {
-      "id": "public-c5a5461b562da40436",
-      "title": "🔥 70€ Bonus für die kostenlose Florin+ Mastercard",
-      "kind": "Gratisartikel",
-      "reward": "Gratisartikel",
-      "url": "https://www.monsterdealz.de/finanzen-sparen/bonusdeals/florin-mastercard-bonus/1610646",
-      "source": "MonsterDealz",
-      "sourceUrl": "https://www.monsterdealz.de/finanzen-sparen/bonusdeals/florin-mastercard-bonus/1610646",
-      "conditionsUrl": "",
-      "image": "https://www.monsterdealz.de/app/uploads/2026/11/Florin_Bonus-Deal_2-600x240.jpg",
-      "stores": [
-        "Rossmann",
-        "Netto",
-        "Amazon"
-      ],
-      "facts": [
-        "Für den 50€ BestChoice-Gutschein von Florin+: Nur für Neukunden , ab 18 Jahren und mit Wohnsitz in Deutschland . Die Karteneröffnung muss im Aktionszeitraum 01.10.2026 bis 31.12.2026 liegen. Karte nach Erhalt aktivieren . Innerhalb von 28 Tagen nach Aktivierung mindestens 150€ Umsatz machen (nicht b",
-        "Die Karteneröffnung muss im Aktionszeitraum 01.10.2026 bis 31.12.2026 liegen."
-      ],
-      "purchasePeriod": "Aktionszeitraum 01.10.2026 bis 31.12.2026",
-      "purchaseEnd": "2026-12-31",
-      "deadline": "",
-      "amountCents": 0,
-      "published": "2026-12-31T20:46:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
