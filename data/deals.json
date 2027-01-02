@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T23:33:42.801404+00:00",
-  "lastSuccessAt": "2027-01-01T23:33:42.801404+00:00",
+  "generatedAt": "2027-01-02T06:03:06.986690+00:00",
+  "lastSuccessAt": "2027-01-02T06:03:06.986690+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,35 +9,35 @@
       "url": "https://www.sparwelt.de/gratis/cashback",
       "status": "ok",
       "count": 8,
-      "updatedAt": "2027-01-01T23:33:42.801404+00:00"
+      "updatedAt": "2027-01-02T06:03:06.986690+00:00"
     },
     {
       "name": "DealDoktor",
       "url": "https://www.dealdoktor.de/themenwelten/gratis/",
       "status": "ok",
       "count": 13,
-      "updatedAt": "2027-01-01T23:33:42.801404+00:00"
+      "updatedAt": "2027-01-02T06:03:06.986690+00:00"
     },
     {
       "name": "DealDoktor RSS",
       "url": "https://www.dealdoktor.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2027-01-01T23:33:42.801404+00:00"
+      "updatedAt": "2027-01-02T06:03:06.986690+00:00"
     },
     {
       "name": "MonsterDealz",
       "url": "https://www.monsterdealz.de/feed/",
       "status": "ok",
-      "count": 2,
-      "updatedAt": "2027-01-01T23:33:42.801404+00:00"
+      "count": 3,
+      "updatedAt": "2027-01-02T06:03:06.986690+00:00"
     },
     {
       "name": "Kostenlos.de",
       "url": "https://www.kostenlos.de/feed/",
       "status": "ok",
       "count": 1,
-      "updatedAt": "2027-01-01T23:33:42.801404+00:00"
+      "updatedAt": "2027-01-02T06:03:06.986690+00:00"
     }
   ],
   "deals": [
@@ -566,6 +566,28 @@
       "deadline": "",
       "amountCents": 30000,
       "published": "2027-01-01T16:17:00+00:00",
+      "verified": false,
+      "cities": [],
+      "category": "Weitere",
+      "evidence": "Öffentlicher Aktionsbericht; Teilnahmebedingungen beim Anbieter prüfen"
+    },
+    {
+      "id": "public-edb580a35178886c4e",
+      "title": "Lotto24: 13 Mio. €! 5€ Neukunden-Gutschein, 4 Felder bereits ab 1€ spielen!",
+      "kind": "Coupons",
+      "reward": "Coupons",
+      "url": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/gewinnspiele/top-5e-lotto24-neukunden-gutschein-bereits-ab-040e-spielen/1308496",
+      "source": "MonsterDealz",
+      "sourceUrl": "https://www.monsterdealz.de/rabatte-gewinnspiele-preisfehler/gewinnspiele/top-5e-lotto24-neukunden-gutschein-bereits-ab-040e-spielen/1308496",
+      "conditionsUrl": "",
+      "image": "https://www.monsterdealz.de/app/uploads/2027/01/lotto24-6aus49-13-millionen-tippschein-600x259.png",
+      "stores": [],
+      "facts": [],
+      "purchasePeriod": "",
+      "purchaseEnd": "",
+      "deadline": "",
+      "amountCents": 0,
+      "published": "2027-01-02T05:30:00+00:00",
       "verified": false,
       "cities": [],
       "category": "Weitere",
